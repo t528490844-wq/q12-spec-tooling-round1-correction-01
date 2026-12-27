@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-structure-unknown-type",
+  "expected_codes": [
+    "S00_approved_object_boundary"
+  ],
+  "expected_status": "FAIL",
+  "generator_options": {
+    "add_unknown_object_type": true
+  }
+}

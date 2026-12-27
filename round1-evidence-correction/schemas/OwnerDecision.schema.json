@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/OwnerDecision",
+  "title": "OwnerDecision (approved main object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "decision_id = DEC-' + sha256(canonical(identity fields excluding decision_id))[:32]",
+  "x-scope-note": "Only structural, identity, reference and authority-presence checks are executable. All production decision semantics lacking explicit Owner-approved definitions are UNRESOLVED_SPEC and BLOCKED.",
+  "type": "object",
+  "required": ["object_type", "decision_id", "decided_by_owner_ref", "target_refs", "decision_text", "declared_rule_ids", "semantic_triggers"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "OwnerDecision"},
+    "decision_id": {"type": "string", "pattern": "^DEC-[0-9a-f]{32}$"},
+    "decided_by_owner_ref": {"type": "string", "pattern": "^OWN-[0-9a-f]{32}$"},
+    "target_refs": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z]{3}-[0-9a-f]{32}$"}},
+    "decision_text": {"type": "string", "minLength": 1, "maxLength": 1000},
+    "declared_rule_ids": {"type": "array", "items": {"type": "string", "pattern": "^(P2-1|TV-NEAR-01|D-[0-9]+[a-z]?)$"}},
+    "semantic_triggers": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z0-9_]+$"}}
+  },
+  "x-no-fields": ["production_effect", "auto_apply", "inherited_proven", "effective_scope"]
+}

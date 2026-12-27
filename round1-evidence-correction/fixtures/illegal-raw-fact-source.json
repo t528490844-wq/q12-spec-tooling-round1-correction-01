@@ -1,0 +1,22 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-raw-fact-source",
+  "expected_codes": [
+    "F02_no_raw_fact_writeback"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "FileArtifact": [
+      {
+        "content_bytes": 64,
+        "content_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "key": "art_raw",
+        "logical_name": "raw/fact_01.bin",
+        "provenance": "RAW_FACT",
+        "source_refs": [
+          "@FileReference:ref_derived"
+        ]
+      }
+    ]
+  }
+}

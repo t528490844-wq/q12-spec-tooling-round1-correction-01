@@ -1,0 +1,19 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-trust-claim",
+  "expected_codes": [
+    "S01_TrustAnchorRecord[0]"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "TrustAnchorRecord": [
+      {
+        "anchor_ref": "EVID-ANCHOR-A",
+        "key": "anchor_a",
+        "signature_present": true,
+        "signature_status": "VERIFIED_AUTHENTICATED",
+        "signing_key_ref": "KEY-A"
+      }
+    ]
+  }
+}

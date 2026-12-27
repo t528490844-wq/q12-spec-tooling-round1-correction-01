@@ -1,0 +1,23 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-root-source-ref",
+  "expected_codes": [
+    "M01_snapshot_source_and_signature_scope"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "SnapshotManifest": [
+      {
+        "artifact_refs": [],
+        "created_by_owner_ref": "@OwnerIdentity:owner_a",
+        "key": "snm_root",
+        "schema_version": "q12-spec-tooling-r10.1/1",
+        "signature_ref": null,
+        "signature_status": "STRUCTURE_ONLY_NOT_AUTHENTICATED",
+        "snapshot_kind": "ROOT",
+        "source_snapshot_ref": "@FileReference:ref_root_snapshot",
+        "source_snapshot_status": "REF_PRESENT"
+      }
+    ]
+  }
+}

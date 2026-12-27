@@ -1,0 +1,14 @@
+{
+  "all_ok": true,
+  "checked_utc": "2026-12-27T09:57:55Z",
+  "manifest_sha256": "552544614ff966b40d47971b70020b79314b357187965c2c7bfd2374be38221e",
+  "schema": "q12-spec-tooling-round1-correction-01-post-packaging-check/v1",
+  "scope": "external post-packaging verification; not part of internal execution count",
+  "sha_list_sha256": "8007fc563996bc0fa224082979e9b2da443acfe1c24b2b5e824784bbbd945b19",
+  "verify_delivery_exit_code": 0,
+  "verify_delivery_stderr": "",
+  "verify_delivery_stdout": "{\"passed\": 14, \"total\": 14, \"all_ok\": true, \"failed\": []}",
+  "zip_members": 502,
+  "zip_sha256": "8193f3f5a98b347ee1bb2fd39bd361d84d85be772833b6c953c69fc8581418a7",
+  "zip_testzip": null
+}

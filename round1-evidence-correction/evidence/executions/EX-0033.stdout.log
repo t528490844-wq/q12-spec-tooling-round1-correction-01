@@ -1,0 +1,1 @@
+{"case_id": "illegal-root-source-ref", "status": "FAIL", "passed": 26, "checks": 27, "failed": ["S00_no_unresolved_symbolic_refs"], "unresolved_spec_ids": []}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/TrustAnchorRecord",
+  "title": "TrustAnchorRecord (approved supporting object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "anchor_id = TRT-' + sha256(canonical(identity fields excluding anchor_id))[:32]",
+  "x-scope-note": "Structure, type and reference existence only. Real signature verification, key rotation, genesis trust chain authentication and recovery records are out of scope and blocked.",
+  "type": "object",
+  "required": ["object_type", "anchor_id", "anchor_ref", "signing_key_ref", "signature_present", "signature_status"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "TrustAnchorRecord"},
+    "anchor_id": {"type": "string", "pattern": "^TRT-[0-9a-f]{32}$"},
+    "anchor_ref": {"type": "string", "pattern": "^EVID-[A-Z0-9_-]{1,64}$"},
+    "signing_key_ref": {"type": "string", "pattern": "^KEY-[A-Z0-9_-]{1,64}$"},
+    "signature_present": {"type": "boolean"},
+    "signature_status": {"const": "STRUCTURE_ONLY_NOT_AUTHENTICATED"}
+  }
+}

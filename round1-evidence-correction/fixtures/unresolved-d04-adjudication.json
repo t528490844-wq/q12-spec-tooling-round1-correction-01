@@ -1,0 +1,24 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-d04-adjudication",
+  "expected_codes": [
+    "SPEC-OD-D04-D21"
+  ],
+  "expected_status": "BLOCKED",
+  "objects": {
+    "OwnerDecision": [
+      {
+        "decided_by_owner_ref": "@OwnerIdentity:owner_a",
+        "decision_text": "Attempt to decide D-11 without formal source text",
+        "declared_rule_ids": [
+          "D-11"
+        ],
+        "key": "dec_01",
+        "semantic_triggers": [],
+        "target_refs": [
+          "@FileReference:ref_raw"
+        ]
+      }
+    ]
+  }
+}

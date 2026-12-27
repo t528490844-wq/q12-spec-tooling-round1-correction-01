@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-trust-key-rotation",
+  "expected_codes": [
+    "SPEC-SM-TRUST-ROTATION"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "TRUST_KEY_ROTATION"
+  ]
+}

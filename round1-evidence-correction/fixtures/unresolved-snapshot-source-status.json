@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-snapshot-source-status",
+  "expected_codes": [
+    "SPEC-SM-SOURCE-STATUS"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "SNAPSHOT_UNDEFINED_SOURCE_STATUS_SEMANTICS"
+  ]
+}

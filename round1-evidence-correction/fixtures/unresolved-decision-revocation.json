@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-decision-revocation",
+  "expected_codes": [
+    "SPEC-OD-REVOCATION"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "REVOCATION_PROPAGATION"
+  ]
+}

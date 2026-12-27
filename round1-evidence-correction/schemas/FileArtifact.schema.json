@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/FileArtifact",
+  "title": "FileArtifact (approved main object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "artifact_id = ART-' + sha256(canonical(identity fields excluding artifact_id))[:32]",
+  "x-invariant": "FileArtifact stores no mutable verification state; RAW_FACT is immutable; DERIVED is regenerable; ADJUDICATION requires human or explicitly authorized subject.",
+  "type": "object",
+  "required": ["object_type", "artifact_id", "logical_name", "provenance", "content_sha256", "content_bytes", "source_refs"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "FileArtifact"},
+    "artifact_id": {"type": "string", "pattern": "^ART-[0-9a-f]{32}$"},
+    "logical_name": {"type": "string", "pattern": "^[A-Za-z0-9_./-]{1,128}$"},
+    "provenance": {"enum": ["RAW_FACT", "DERIVED", "ADJUDICATION"]},
+    "content_sha256": {"type": "string", "format": "sha256-hex"},
+    "content_bytes": {"type": "integer", "minimum": 0},
+    "source_refs": {"type": "array", "items": {"type": "string", "pattern": "^REF-[0-9a-f]{32}$"}}
+  },
+  "x-no-fields": ["verification_state", "verification_seq", "status", "adoption_status", "approved", "proven", "signature_verified"]
+}

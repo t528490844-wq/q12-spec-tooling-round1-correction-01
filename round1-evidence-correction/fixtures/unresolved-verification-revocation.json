@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-verification-revocation",
+  "expected_codes": [
+    "SPEC-FA-REVOCATION"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "VERIFICATION_REVOCATION_PROPAGATION"
+  ]
+}

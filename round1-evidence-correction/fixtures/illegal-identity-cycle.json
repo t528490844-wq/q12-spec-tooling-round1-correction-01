@@ -1,0 +1,74 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-identity-cycle",
+  "expected_codes": [
+    "S00_no_unresolved_symbolic_refs"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "FileArtifact": [
+      {
+        "content_bytes": 128,
+        "content_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "key": "art_derived",
+        "logical_name": "derived/snapshot_01.json",
+        "provenance": "DERIVED",
+        "source_refs": [
+          "@FileReference:ref_raw"
+        ]
+      },
+      {
+        "content_bytes": 8,
+        "content_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "key": "art_a",
+        "logical_name": "derived/a.json",
+        "provenance": "DERIVED",
+        "source_refs": [
+          "@FileReference:ref_b"
+        ]
+      },
+      {
+        "content_bytes": 8,
+        "content_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "key": "art_b",
+        "logical_name": "derived/b.json",
+        "provenance": "DERIVED",
+        "source_refs": [
+          "@FileReference:ref_a"
+        ]
+      }
+    ],
+    "FileReference": [
+      {
+        "key": "ref_raw",
+        "provenance": "RAW_FACT",
+        "target_key": "art_raw",
+        "target_kind": "FileArtifact"
+      },
+      {
+        "key": "ref_derived",
+        "provenance": "DERIVED",
+        "target_key": "art_derived",
+        "target_kind": "FileArtifact"
+      },
+      {
+        "key": "ref_root_snapshot",
+        "provenance": "DERIVED",
+        "target_key": "snm_root",
+        "target_kind": "SnapshotManifest"
+      },
+      {
+        "key": "ref_a",
+        "provenance": "DERIVED",
+        "target_key": "art_a",
+        "target_kind": "FileArtifact"
+      },
+      {
+        "key": "ref_b",
+        "provenance": "DERIVED",
+        "target_key": "art_b",
+        "target_kind": "FileArtifact"
+      }
+    ]
+  }
+}

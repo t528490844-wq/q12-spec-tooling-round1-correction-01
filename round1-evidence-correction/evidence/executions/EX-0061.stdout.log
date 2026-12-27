@@ -1,0 +1,1 @@
+{"case_id": "unresolved-trust-key-rotation", "status": "BLOCKED", "passed": 31, "checks": 32, "failed": [], "unresolved_spec_ids": ["SPEC-SM-TRUST-ROTATION"]}

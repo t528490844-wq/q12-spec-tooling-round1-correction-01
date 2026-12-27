@@ -1,0 +1,19 @@
+{
+  "base": "normal-root",
+  "case_id": "boundary-minimal-objects",
+  "delete_objects": {
+    "FileReference": [
+      "ref_root_snapshot"
+    ],
+    "OwnerDecision": [
+      "dec_01"
+    ],
+    "SnapshotManifest": [
+      "snm_root"
+    ]
+  },
+  "expected_codes": [
+    "S00_approved_object_boundary"
+  ],
+  "expected_status": "PASS"
+}

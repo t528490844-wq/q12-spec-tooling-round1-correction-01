@@ -1,0 +1,18 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-pending-file",
+  "expected_codes": [
+    "SPEC-PENDING-RESOLUTION"
+  ],
+  "expected_status": "BLOCKED",
+  "objects": {
+    "PendingFileRecord": [
+      {
+        "file_ref": "@FileReference:ref_derived",
+        "key": "pnd1",
+        "owner_ref": "@OwnerIdentity:owner_a",
+        "reason_code": "PENDING-OWNER_ADJUDICATION"
+      }
+    ]
+  }
+}

@@ -1,0 +1,993 @@
+{
+  "all_ok": true,
+  "environment": {
+    "cwd": "D:\\q12\\round1-evidence-correction",
+    "executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "flags": "-X utf8 -I -B",
+    "platform": "win32",
+    "pycache_writes_disabled": true,
+    "python": "3.13.14",
+    "pythonutf8": "1"
+  },
+  "execution_count": 77,
+  "execution_ids": [
+    "EX-0001",
+    "EX-0002",
+    "EX-0003",
+    "EX-0004",
+    "EX-0005",
+    "EX-0006",
+    "EX-0007",
+    "EX-0008",
+    "EX-0009",
+    "EX-0010",
+    "EX-0011",
+    "EX-0012",
+    "EX-0013",
+    "EX-0014",
+    "EX-0015",
+    "EX-0016",
+    "EX-0017",
+    "EX-0018",
+    "EX-0019",
+    "EX-0020",
+    "EX-0021",
+    "EX-0022",
+    "EX-0023",
+    "EX-0024",
+    "EX-0025",
+    "EX-0026",
+    "EX-0027",
+    "EX-0028",
+    "EX-0029",
+    "EX-0030",
+    "EX-0031",
+    "EX-0032",
+    "EX-0033",
+    "EX-0034",
+    "EX-0035",
+    "EX-0036",
+    "EX-0037",
+    "EX-0038",
+    "EX-0039",
+    "EX-0040",
+    "EX-0041",
+    "EX-0042",
+    "EX-0043",
+    "EX-0044",
+    "EX-0045",
+    "EX-0046",
+    "EX-0047",
+    "EX-0048",
+    "EX-0049",
+    "EX-0050",
+    "EX-0051",
+    "EX-0052",
+    "EX-0053",
+    "EX-0054",
+    "EX-0055",
+    "EX-0056",
+    "EX-0057",
+    "EX-0058",
+    "EX-0059",
+    "EX-0060",
+    "EX-0061",
+    "EX-0062",
+    "EX-0063",
+    "EX-0064",
+    "EX-0065",
+    "EX-0066",
+    "EX-0067",
+    "EX-0068",
+    "EX-0069",
+    "EX-0070",
+    "EX-0071",
+    "EX-0072",
+    "EX-0073",
+    "EX-0074",
+    "EX-0075",
+    "EX-0076",
+    "EX-0077"
+  ],
+  "finished_utc": "2026-12-27T09:55:29Z",
+  "is_correction_reexecution": true,
+  "not_executed": [],
+  "schema": "q12-spec-tooling-round1-correction-01-test-results/v1",
+  "sections": {
+    "core_unittest": {
+      "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -I -B -m unittest discover -s tests -p test_*.py -v",
+      "execution_id": "EX-0001",
+      "exit_code": 0,
+      "last_line": "OK",
+      "stdout_log": "evidence/executions/EX-0001.stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fixture_matrix": {
+      "cases": [
+        {
+          "actual_status": "PASS",
+          "bundle_sha256": "ce244a849af6fcc2d89deee5b7fa32e5b31b42238d97b40d7a6412e02f20ffe6",
+          "case_id": "normal-root",
+          "expected_codes": [
+            "S00_approved_object_boundary",
+            "R01_reference_integrity",
+            "F01_no_identity_cycle",
+            "F02_no_raw_fact_writeback",
+            "F03_first_verification_identity_computable",
+            "F04_fileartifact_no_mutable_state",
+            "F05_two_phase_structure",
+            "M01_snapshot_source_and_signature_scope",
+            "D01_decision_authority_and_approved_rules",
+            "P01_data_state_principles"
+          ],
+          "expected_exit_code": 0,
+          "expected_status": "PASS",
+          "generate_execution_id": "EX-0004",
+          "generate_exit_code": 0,
+          "input_sha256": "8e3b8b2a2fc82a1e8164eda38cf4c895ef1332fec0043aeab0165ec08d7aa63d",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0005.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0005",
+          "validate_exit_code": 0,
+          "validation_output": "evidence/runs/validations/normal-root.json",
+          "validation_sha256": "ab30875fd91b41189fb676564c41040269cd581bc153cfc9fddb652f59bfbaf9"
+        },
+        {
+          "actual_status": "PASS",
+          "bundle_sha256": "0ee93fe49a3d12d48bdb20b8dba25100f24a64bb918aee6f1b28e40e8bd6136c",
+          "case_id": "normal-derived",
+          "expected_codes": [
+            "M01_snapshot_source_and_signature_scope"
+          ],
+          "expected_exit_code": 0,
+          "expected_status": "PASS",
+          "generate_execution_id": "EX-0006",
+          "generate_exit_code": 0,
+          "input_sha256": "ad2afa93114f121f32b2ba122584c060815a4a8f346dde5cf6a1542af03e24d4",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0007.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0007",
+          "validate_exit_code": 0,
+          "validation_output": "evidence/runs/validations/normal-derived.json",
+          "validation_sha256": "800af0c1e68ab0b8de02d3d56cdb901d20ad2b92fd1592bc6030095c569269e4"
+        },
+        {
+          "actual_status": "PASS",
+          "bundle_sha256": "9fd8b66bd5e014e2222dd736d802c411c867a2ba1d83d31a05febbe94008c025",
+          "case_id": "boundary-empty-lists",
+          "expected_codes": [
+            "M01_snapshot_source_and_signature_scope"
+          ],
+          "expected_exit_code": 0,
+          "expected_status": "PASS",
+          "generate_execution_id": "EX-0008",
+          "generate_exit_code": 0,
+          "input_sha256": "62658ab702f1f1178545680cb3c40e7b454afb3f5d44ee610b6a9a956bc19ff4",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0009.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0009",
+          "validate_exit_code": 0,
+          "validation_output": "evidence/runs/validations/boundary-empty-lists.json",
+          "validation_sha256": "2173f95136caee89bcf0fca1b92e48fa5f5a53dc98767c3ae85e1bcb15667a0b"
+        },
+        {
+          "actual_status": "PASS",
+          "bundle_sha256": "4b7896baac92b44099eb5ca885c12c85abe79021ec58b64cccbfb39c78e022ac",
+          "case_id": "boundary-minimal-objects",
+          "expected_codes": [
+            "S00_approved_object_boundary"
+          ],
+          "expected_exit_code": 0,
+          "expected_status": "PASS",
+          "generate_execution_id": "EX-0010",
+          "generate_exit_code": 0,
+          "input_sha256": "200042aa6fbb55aa9b98495f8374d3aaae327a75d8e1f7003007593ec475c5ba",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0011.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0011",
+          "validate_exit_code": 0,
+          "validation_output": "evidence/runs/validations/boundary-minimal-objects.json",
+          "validation_sha256": "42c386d539cdfa6e3a02598b3a2ddb78192b4aa8988e7722f20b5bc1f66b0b0a"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "5f9ae5a5e19959aafe4351cf1d1fcc59c0e7aba5c92f0579fceb9889614b37e3",
+          "case_id": "illegal-structure-unknown-type",
+          "expected_codes": [
+            "S00_approved_object_boundary"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0012",
+          "generate_exit_code": 0,
+          "input_sha256": "6f05f8e044caf604339d1d71947552eb4247a498e7181f0cba4e1f90b0253bb7",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0013.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0013",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-structure-unknown-type.json",
+          "validation_sha256": "f752af4c8194477b4e6ce661ba58ad8b801d5fe95b572171161d940aed67cbd9"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "1cf9493f1ae2f34bbc51923fc1555d4e8e16a91adbc33e48206beb141f94e6fd",
+          "case_id": "illegal-structure-mutable-state",
+          "expected_codes": [
+            "S01_FileArtifact[0]",
+            "F04_fileartifact_no_mutable_state"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0014",
+          "generate_exit_code": 0,
+          "input_sha256": "bdbfd89c047559af91e4d1ea80427bbcd9900fa336a97ac6aad61f44bd655db1",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0015.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0015",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-structure-mutable-state.json",
+          "validation_sha256": "22963bde6285782dae84474a6251cdddcc2d8542564d05d17ffbb0dfe41ccfb7"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "903273ddd73e0148043d2fe7ea4ce73b648a1e34ae02e36f4103e24f4f3f9969",
+          "case_id": "illegal-identity-break",
+          "expected_codes": [
+            "I01_"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0016",
+          "generate_exit_code": 0,
+          "input_sha256": "107a6065f6d373f87635b335987bdbb39ce226ba97712c38b57c62b65bc0c3d6",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0017.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0017",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-identity-break.json",
+          "validation_sha256": "311cc10701c928cecc0a0a9445d014362d4cbceccacc86a79fca3c52b4d55db9"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "84d3e035da7cc9785511b7dbe6cbe1cf55093b8b0a4d461803c75faba05b7ca4",
+          "case_id": "illegal-reference-missing",
+          "expected_codes": [
+            "R01_reference_integrity"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0018",
+          "generate_exit_code": 0,
+          "input_sha256": "d874809d94d456b4172cf2f653d340d2cfe031077b9b1546668697b728025ebe",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0019.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0019",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-reference-missing.json",
+          "validation_sha256": "abfff99cc44a5d48dfd478ff1e45c3c281420697170c7aebe5844cd629a38acb"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "fc47745d8c9c1dbe7fde3f01a04221b6074c940aaf9a141f75d7cb4a699540da",
+          "case_id": "illegal-identity-cycle",
+          "expected_codes": [
+            "S00_no_unresolved_symbolic_refs"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0020",
+          "generate_exit_code": 0,
+          "input_sha256": "250146627391e316dd96cf6031eeb77175a3e8675364ac37d9bd64af2e997598",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0021.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0021",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-identity-cycle.json",
+          "validation_sha256": "f1a587be16ab60f395da7c3709bafc59607f2f8e84af0b6cc4b4cec55f209816"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "52e5653eab4112ab48e5f1d6fd184361cd76106c899c96cfedcc2de8c14538e2",
+          "case_id": "illegal-raw-fact-source",
+          "expected_codes": [
+            "F02_no_raw_fact_writeback"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0022",
+          "generate_exit_code": 0,
+          "input_sha256": "87bf476d5e2c17ced7602b779d0c771bf2a500863e2a142bb0cc281ad48ca8bc",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0023.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0023",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-raw-fact-source.json",
+          "validation_sha256": "1378524ad5331e82eca10ed58e8ddc4ff30041331248da4bac33c746eb0705ca"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "378508217f181ee4dfe1268008827ed2298b0979050ba4846faa76cb0e43145e",
+          "case_id": "illegal-raw-fact-writeback",
+          "expected_codes": [
+            "F02_no_raw_fact_writeback",
+            "SPEC-FA-SEQ"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0024",
+          "generate_exit_code": 0,
+          "input_sha256": "b44051de198731ff344f01120ebe0b550fe914ecdbbba86adb4ba9ee88fe2e57",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0025.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-FA-SEQ",
+            "SPEC-FA-STATE-DERIVATION",
+            "SPEC-FA-REVOCATION",
+            "SPEC-FA-CONCURRENCY"
+          ],
+          "validate_execution_id": "EX-0025",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-raw-fact-writeback.json",
+          "validation_sha256": "e583c4fbd86280d990b4d227f83b7646ba69a59c4457d9658d30ffd037c3a373"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "99fa51a4287199d9beeeb7bd98dea5e18fa57c31accf39ba53896439406de944",
+          "case_id": "illegal-trust-claim",
+          "expected_codes": [
+            "S01_TrustAnchorRecord[0]"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0026",
+          "generate_exit_code": 0,
+          "input_sha256": "52ac68b0aa172ae2b930f9c494d988f598cc710b6ee367c3e71da14e999bdcb1",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0027.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0027",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-trust-claim.json",
+          "validation_sha256": "beb07b2001af17b31eba925c2358bcc9658ac4610d45a0c1b0de4f7fc6c4d7eb"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "e57b031c754c1142a51e03ee98acf14c49ac3bb4e87a0ef50012078b3e3a8428",
+          "case_id": "illegal-snapshot-trust-claim",
+          "expected_codes": [
+            "M01_snapshot_source_and_signature_scope"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0028",
+          "generate_exit_code": 0,
+          "input_sha256": "c069b30ba7a8db161ce5c553bee3f730bf9418359894a5cc0c755fd9557428a1",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0029.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0029",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-snapshot-trust-claim.json",
+          "validation_sha256": "6530a7b7d8997cd7db00aacabc3cb48f92ab705b29ef82909c1e0a4147ec8f0c"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "2b787f3816130eb716df721ed2ddda0cff93813f42432ae1371b0f5066c4b863",
+          "case_id": "illegal-decision-authority",
+          "expected_codes": [
+            "D01_decision_authority_and_approved_rules"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0030",
+          "generate_exit_code": 0,
+          "input_sha256": "d4999951fa9f084e9fea296e9d555af6f44501c22f28cc64e1f777d09921e348",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0031.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0031",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-decision-authority.json",
+          "validation_sha256": "bdbf68757843b6d0fef2f125feec6a400888ec4f957a36fce8922c912b8b7961"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "610fb78f7c0cc36d656f186b742e7a899980bad8bbf64ff01bff8c5a9a96c821",
+          "case_id": "illegal-root-source-ref",
+          "expected_codes": [
+            "M01_snapshot_source_and_signature_scope"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0032",
+          "generate_exit_code": 0,
+          "input_sha256": "7971e23fbb596c15900378d72203d406d0869dff871cb54941adfa4d9ec520d8",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0033.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0033",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-root-source-ref.json",
+          "validation_sha256": "fcc4c8cb7bc8b08a65d8af134ca7bfc4c891f531d49358e86e57d0fc70de2449"
+        },
+        {
+          "actual_status": "FAIL",
+          "bundle_sha256": "4ef025832f07514bf2b6365763cca3a5bee22f6e73d5a1432d99cfe319602d57",
+          "case_id": "illegal-derived-bad-status",
+          "expected_codes": [
+            "M01_snapshot_source_and_signature_scope"
+          ],
+          "expected_exit_code": 2,
+          "expected_status": "FAIL",
+          "generate_execution_id": "EX-0034",
+          "generate_exit_code": 0,
+          "input_sha256": "d0bd005b2a0a4579d3e55d5b44726dde1d9d9b603646df797e2bc23a0932a5c3",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0035.stdout.log",
+          "unresolved_spec_ids": [],
+          "validate_execution_id": "EX-0035",
+          "validate_exit_code": 2,
+          "validation_output": "evidence/runs/validations/illegal-derived-bad-status.json",
+          "validation_sha256": "bc80487aaac3c0ff1819d554c012a7a5a32e14789567fcb074d52bce9a851b05"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "a785bfcf55553ea45e26e1dad6d0fee177393f19b70540fd2a57b5d97923213c",
+          "case_id": "unresolved-decision-scope",
+          "expected_codes": [
+            "SPEC-OD-FULL-SCOPE"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0036",
+          "generate_exit_code": 0,
+          "input_sha256": "c93274eed59e6f86685f4d55c3525ee68d3df3b72c67a66350a44aab1301a7c4",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0037.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-FULL-SCOPE"
+          ],
+          "validate_execution_id": "EX-0037",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-scope.json",
+          "validation_sha256": "da4d6a056cc674d9aa06f9610c0645c285256b4afa7c4744ec2ab23e718a438f"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "170e502b10b5af2bba838eba4c0e59766e61e3b650cd58769c11dd5d2b878234",
+          "case_id": "unresolved-decision-set-all",
+          "expected_codes": [
+            "SPEC-OD-SET-VS-ALL"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0038",
+          "generate_exit_code": 0,
+          "input_sha256": "01f20f31b0fa96a54eedc851824474dacfa8ea25f8cbd053cb6cb586a7b4b4ef",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0039.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-SET-VS-ALL"
+          ],
+          "validate_execution_id": "EX-0039",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-set-all.json",
+          "validation_sha256": "5ecfadbac366769f6c6bac83b849de424cad5d62a0cb3f94871b522435c07ac0"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "1ff5822940455d646964a2ac939be2bc6ff5298572823ddb4275bcffbfb12ae5",
+          "case_id": "unresolved-decision-rejected-override",
+          "expected_codes": [
+            "SPEC-OD-REJECTED-OVERRIDE"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0040",
+          "generate_exit_code": 0,
+          "input_sha256": "b31fd889b88f453733863f269609e82759ba3ddb0e2c08e94984f1564be91255",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0041.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-REJECTED-OVERRIDE"
+          ],
+          "validate_execution_id": "EX-0041",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-rejected-override.json",
+          "validation_sha256": "7c840b41797af29197010eeecff140b662830419bec56e51b7d3d9340b605ee8"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "0a0b35ac28dfdf7e718bd07f91cc61bdfe89ad564e762a6cc33d720e333ddfb8",
+          "case_id": "unresolved-decision-partial-supersede",
+          "expected_codes": [
+            "SPEC-OD-PARTIAL-SUPERSEDE"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0042",
+          "generate_exit_code": 0,
+          "input_sha256": "707167ebd1a56c7a74c84e388d316099f7281bf488f4907a1bfd0d041c781569",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0043.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-PARTIAL-SUPERSEDE"
+          ],
+          "validate_execution_id": "EX-0043",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-partial-supersede.json",
+          "validation_sha256": "2a77d9e5dab4b75a8eef48791b831d1ce2459e19ae182d587f96b33d26ad07b4"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "8130245bb18389185fe920c74498b24c86f1a4c3d5f0db1831477a616db8bbf4",
+          "case_id": "unresolved-decision-time-order",
+          "expected_codes": [
+            "SPEC-OD-TIME-ORDER"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0044",
+          "generate_exit_code": 0,
+          "input_sha256": "879f9bea46f5d6751dd50a62fbe2b538efbc86541cec872ad237e9a8114aad81",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0045.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-TIME-ORDER"
+          ],
+          "validate_execution_id": "EX-0045",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-time-order.json",
+          "validation_sha256": "37b50d7e3632ae9b8405bf25237250d638fdce348f09260977c49ed13e3bd01c"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "1b2cf323bbcf415efbdf905ac9415d5acc3864b48ae618c0355b4051b3cd23f2",
+          "case_id": "unresolved-decision-revocation",
+          "expected_codes": [
+            "SPEC-OD-REVOCATION"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0046",
+          "generate_exit_code": 0,
+          "input_sha256": "79e407c54e47515e5eee0e50490c60f1ef796c04215e1c620f33a8d0bfd750cb",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0047.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-REVOCATION"
+          ],
+          "validate_execution_id": "EX-0047",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-revocation.json",
+          "validation_sha256": "a27b20060faf0513ae48b3c8026ac238ac0160ece7c8ca9f346d1037695c072d"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "5728896d549b5f52fa7a5afb3db39cd8886ef4d062716b81f167f4a599946fcf",
+          "case_id": "unresolved-decision-other",
+          "expected_codes": [
+            "SPEC-OD-OTHER"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0048",
+          "generate_exit_code": 0,
+          "input_sha256": "af9b3f988a3703e6bc7ad95bf8bbc8d0249d31debd4303a002535d383af7b791",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0049.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-OTHER"
+          ],
+          "validate_execution_id": "EX-0049",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-decision-other.json",
+          "validation_sha256": "c5e4383f2ce5d135dbd68caf5e4830aec74446c0dc07aa6ed36b6fe1cc2a5046"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "bc9f98b418f6120f514d1528b6777f063bd9c8371d43366c72e7e1c658179428",
+          "case_id": "unresolved-d04-adjudication",
+          "expected_codes": [
+            "SPEC-OD-D04-D21"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0050",
+          "generate_exit_code": 0,
+          "input_sha256": "955bd5a2e9e2b649415e0a4df98fe9113a526d68e3217f5268b92cc8f3cb7d4f",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0051.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-D04-D21"
+          ],
+          "validate_execution_id": "EX-0051",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-d04-adjudication.json",
+          "validation_sha256": "bc9f6fdab7c1056a6a6e86377397833cbcb8b40119433a621177aa281ec18485"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "99c7259d1bd5aec61790fd727be1f66c56b8710f7ee9cae382d293a87446fedb",
+          "case_id": "unresolved-readjudicate",
+          "expected_codes": [
+            "SPEC-OD-READJUDICATE"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0052",
+          "generate_exit_code": 0,
+          "input_sha256": "35f1a342e718e616560ac5ad001f1c909c39762026dc2d065d0a8d6d88cd7deb",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0053.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-OD-READJUDICATE"
+          ],
+          "validate_execution_id": "EX-0053",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-readjudicate.json",
+          "validation_sha256": "b8a15e5d15446efd854ccbc21bad5178a0ed8f0330c0ac49d8d5f47c4e274c8b"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "815431540bdc425dde43a247ebd35d894f39ba971cb3ec80489081d2e2ffb6cb",
+          "case_id": "unresolved-verification-two-phase",
+          "expected_codes": [
+            "F05_two_phase_structure",
+            "SPEC-FA-SEQ",
+            "SPEC-FA-STATE-DERIVATION",
+            "SPEC-FA-REVOCATION",
+            "SPEC-FA-CONCURRENCY"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0054",
+          "generate_exit_code": 0,
+          "input_sha256": "4e90e39acc605f8d65930aa6adb5bfafb7109885967927eb1d705e7cc586e2bb",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0055.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-FA-SEQ",
+            "SPEC-FA-STATE-DERIVATION",
+            "SPEC-FA-REVOCATION",
+            "SPEC-FA-CONCURRENCY"
+          ],
+          "validate_execution_id": "EX-0055",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-verification-two-phase.json",
+          "validation_sha256": "c8d69cf80f75b3198bf31aea736f04827e2bea0bfa95ed12f580fec2b2462054"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "8bb1642dbc0c5bca946d30ef9f274a72ace00aba7565941fd870dd86f865e624",
+          "case_id": "unresolved-pending-file",
+          "expected_codes": [
+            "SPEC-PENDING-RESOLUTION"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0056",
+          "generate_exit_code": 0,
+          "input_sha256": "dc5a22d9ae772e39de84d50f62107143c9a59275d29d747da1e62d9e0b222f80",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0057.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-PENDING-RESOLUTION"
+          ],
+          "validate_execution_id": "EX-0057",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-pending-file.json",
+          "validation_sha256": "4ff790a5efb69baf72738229923a21bde547c9481ddb4051656ecdfd5f7cf023"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "6e1591ae8b72c07aeec8e34a9f3ab93ab068e936fe9ecf2251791ea51dc0325c",
+          "case_id": "unresolved-trust-signature",
+          "expected_codes": [
+            "SPEC-SM-TRUST-SIG"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0058",
+          "generate_exit_code": 0,
+          "input_sha256": "c387f5f99e90093606ca01464dfa5b8a0c70f336bc20a0a053a538adb3f2088a",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0059.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-SM-TRUST-SIG"
+          ],
+          "validate_execution_id": "EX-0059",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-trust-signature.json",
+          "validation_sha256": "0b0ca0642a773990655094f03dd1778b25565c518c6e7fdb899837096984eb9a"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "8e8a6d9453aaae9c9150dea31a261c403cf80e1884e2542c2d86d3a67986e33f",
+          "case_id": "unresolved-trust-key-rotation",
+          "expected_codes": [
+            "SPEC-SM-TRUST-ROTATION"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0060",
+          "generate_exit_code": 0,
+          "input_sha256": "c71f088109427ea2b3fb4bc2fbb551f5db375b4c9542833aca21c3f18d2ccdff",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0061.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-SM-TRUST-ROTATION"
+          ],
+          "validate_execution_id": "EX-0061",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-trust-key-rotation.json",
+          "validation_sha256": "e10dab2b014bf6f313fa86fffa4113bd9b734b1c0956014ff98bf8750a9d9909"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "16991be0e6be158769b12e2e3bd46d095e7612ac2f11674171571e76d404371c",
+          "case_id": "unresolved-trust-genesis",
+          "expected_codes": [
+            "SPEC-SM-TRUST-GENESIS"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0062",
+          "generate_exit_code": 0,
+          "input_sha256": "fff7dc0150f6f2174bf91fe8211a6a7ef3b04c3d99e652ccd5e0fcd8cf617af6",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0063.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-SM-TRUST-GENESIS"
+          ],
+          "validate_execution_id": "EX-0063",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-trust-genesis.json",
+          "validation_sha256": "23bcb966c809c6fecae766c118397243d3cbf31ef9ac580d24d631fc0e059ea1"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "ad29bfa2e3c639663d0d20eb7fa68a672b20f91d3c6220e6ce0bf29d58401432",
+          "case_id": "unresolved-trust-recovery",
+          "expected_codes": [
+            "SPEC-SM-TRUST-RECOVERY"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0064",
+          "generate_exit_code": 0,
+          "input_sha256": "b52d32cf1a2d21791e0353efd69da832de33c1d925be897b7557934b728216e2",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0065.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-SM-TRUST-RECOVERY"
+          ],
+          "validate_execution_id": "EX-0065",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-trust-recovery.json",
+          "validation_sha256": "e7abbb911b600e99381b5b16ab90b95022d3895c82465c682e612c0cdbbaa3f7"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "694b5357cc4ca6b100f5894835c7bcb84354ceb6902081e3fe4f2a5e07b5e2fe",
+          "case_id": "unresolved-snapshot-source-status",
+          "expected_codes": [
+            "SPEC-SM-SOURCE-STATUS"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0066",
+          "generate_exit_code": 0,
+          "input_sha256": "cff6a7333b91fbd8c17870a1d5413311f2f338d3097dafc83fced4a9dbd92b4e",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0067.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-SM-SOURCE-STATUS"
+          ],
+          "validate_execution_id": "EX-0067",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-snapshot-source-status.json",
+          "validation_sha256": "f7f357242620dd6b5ee1f089135b58de52225dde7ca44f3d44afa5c175c5b848"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "1f99dad0759fac5d28f1bf3f47f8567eec6a42abccd3d0fd247cd7f51852b599",
+          "case_id": "unresolved-verification-state-derivation",
+          "expected_codes": [
+            "SPEC-FA-STATE-DERIVATION"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0068",
+          "generate_exit_code": 0,
+          "input_sha256": "b30bf457857e762b4f2d7c95caa77c96f0aa28e16152c8f3306af4221bcb06e4",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0069.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-FA-STATE-DERIVATION"
+          ],
+          "validate_execution_id": "EX-0069",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-verification-state-derivation.json",
+          "validation_sha256": "57fe5ed3711005181e4ac68d5076e33c96480b65b96db66580272c570dd77d59"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "d8056d380a76ef1fbb3083593e047479774b31886522e58a4e84bc21e1b191eb",
+          "case_id": "unresolved-verification-revocation",
+          "expected_codes": [
+            "SPEC-FA-REVOCATION"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0070",
+          "generate_exit_code": 0,
+          "input_sha256": "5edc8c702954e3e241980049f330c5f99054169a599c072721b6ff91edf317bf",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0071.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-FA-REVOCATION"
+          ],
+          "validate_execution_id": "EX-0071",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-verification-revocation.json",
+          "validation_sha256": "69e0010a62be7af6ea01a738dfad6f290ab3e1e5c19ecbc39804fb6c33040a70"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "7e30f5d782290972c86742336857a9fec4f951bc8e4b38294d1e06d0648ae841",
+          "case_id": "unresolved-verification-concurrency",
+          "expected_codes": [
+            "SPEC-FA-CONCURRENCY"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0072",
+          "generate_exit_code": 0,
+          "input_sha256": "c68b68ed0b1b5a44d084f921357687eb6822e04c062673989d27a47a5218ccc6",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0073.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-FA-CONCURRENCY"
+          ],
+          "validate_execution_id": "EX-0073",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-verification-concurrency.json",
+          "validation_sha256": "37ff7aef727c85731e820d4789eb229f4527a49cf3f2e52532dd37a6b6e49096"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "0eb3a46d6b2d5852143d53dd0deb535f5d7898ec821226dd6ad6bbbab066d44e",
+          "case_id": "unresolved-historical-proven",
+          "expected_codes": [
+            "SPEC-PR-HISTORICAL-PROVEN"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0074",
+          "generate_exit_code": 0,
+          "input_sha256": "58711a96e816612f677223bb77dab220afd6b604890a5fe20bd48cc9873f172f",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0075.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-PR-HISTORICAL-PROVEN"
+          ],
+          "validate_execution_id": "EX-0075",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-historical-proven.json",
+          "validation_sha256": "4eae2bc9855393f74fc50601bc9d19e7b3048fee10481c478b536684cfbf7da1"
+        },
+        {
+          "actual_status": "BLOCKED",
+          "bundle_sha256": "5f0ef066fc04a357474d305471e742d2a7d167076be51e1129c8328907bb0068",
+          "case_id": "unresolved-216-144-mapping",
+          "expected_codes": [
+            "SPEC-PR-216-144"
+          ],
+          "expected_exit_code": 3,
+          "expected_status": "BLOCKED",
+          "generate_execution_id": "EX-0076",
+          "generate_exit_code": 0,
+          "input_sha256": "867a45257bec765c48b58317362a112b5a33241e6474c2dafd30047be1417f2c",
+          "missing_codes": [],
+          "ok": true,
+          "stdout_log": "evidence/executions/EX-0077.stdout.log",
+          "unresolved_spec_ids": [
+            "SPEC-PR-216-144"
+          ],
+          "validate_execution_id": "EX-0077",
+          "validate_exit_code": 3,
+          "validation_output": "evidence/runs/validations/unresolved-216-144-mapping.json",
+          "validation_sha256": "a8666e5355919d55b33c39e3d16caf2b449ed9d6ced29056a9e76ae41ff3f800"
+        }
+      ],
+      "categories": {
+        "BLOCKED": 21,
+        "FAIL": 12,
+        "PASS": 4
+      },
+      "count": 37,
+      "passed": 37
+    },
+    "generator_determinism": [
+      {
+        "case_id": "normal-root",
+        "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -I -B generator/generate.py --input fixtures/normal-root.json --out evidence/generated/normal-root --repeat 2",
+        "core_bundle_bytes": 3460,
+        "core_bundle_sha256": "ce244a849af6fcc2d89deee5b7fa32e5b31b42238d97b40d7a6412e02f20ffe6",
+        "core_output": "evidence/generated/normal-root/core-output.json",
+        "core_output_sha256": "8e8e21d0717ab25267fe385fe4efba7aca225198b1780673abcdf8232d41605f",
+        "execution_id": "EX-0002",
+        "exit_code": 0,
+        "identities_bytes": 2006,
+        "identities_sha256": "1b19fd305792dce9383820cd88aebf08445196269500fbc4c22751268f2addb6",
+        "input_sha256": "8e3b8b2a2fc82a1e8164eda38cf4c895ef1332fec0043aeab0165ec08d7aa63d",
+        "repeat_identical": true,
+        "stdout_log": "evidence/executions/EX-0002.stdout.log"
+      },
+      {
+        "case_id": "normal-derived",
+        "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -I -B generator/generate.py --input fixtures/normal-derived.json --out evidence/generated/normal-derived --repeat 2",
+        "core_bundle_bytes": 3949,
+        "core_bundle_sha256": "0ee93fe49a3d12d48bdb20b8dba25100f24a64bb918aee6f1b28e40e8bd6136c",
+        "core_output": "evidence/generated/normal-derived/core-output.json",
+        "core_output_sha256": "b1a285b9809ee6441bc7998884ea6b90b9dd4854e45411a5c6e8caa4d3b7220d",
+        "execution_id": "EX-0003",
+        "exit_code": 0,
+        "identities_bytes": 2209,
+        "identities_sha256": "64daf1aa330a053c783b561f222d26c6aa3f7e6151deb60d99323970aed464fb",
+        "input_sha256": "ad2afa93114f121f32b2ba122584c060815a4a8f346dde5cf6a1542af03e24d4",
+        "repeat_identical": true,
+        "stdout_log": "evidence/executions/EX-0003.stdout.log"
+      }
+    ]
+  },
+  "started_utc": "2026-12-27T09:55:17Z",
+  "task": "Q12-SPEC-TOOLING-ROUND1-CORRECTION-01"
+}

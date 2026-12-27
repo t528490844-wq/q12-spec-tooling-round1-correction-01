@@ -1,0 +1,22 @@
+test_execution_records_have_unique_ids_and_valid_categories (test_correction_evidence.CorrectionEvidenceTests.test_execution_records_have_unique_ids_and_valid_categories) ... ok
+test_realpath_root_and_boundary (test_correction_evidence.CorrectionEvidenceTests.test_realpath_root_and_boundary) ... ok
+test_resolve_rejects_traversal (test_correction_evidence.CorrectionEvidenceTests.test_resolve_rejects_traversal) ... ok
+test_write_ledger_columns_and_contiguity (test_correction_evidence.CorrectionEvidenceTests.test_write_ledger_columns_and_contiguity) ... ok
+test_05_determinism_and_core_hashes (test_toolchain.TestGeneratorValidator.test_05_determinism_and_core_hashes) ... ok
+test_06_normal_root_pass_and_identity (test_toolchain.TestGeneratorValidator.test_06_normal_root_pass_and_identity) ... ok
+test_07_approved_decisions_only (test_toolchain.TestGeneratorValidator.test_07_approved_decisions_only) ... ok
+test_08_fixture_matrix_statuses_and_codes (test_toolchain.TestGeneratorValidator.test_08_fixture_matrix_statuses_and_codes) ... ok
+test_09_decision_unresolved_semantics_blocked (test_toolchain.TestGeneratorValidator.test_09_decision_unresolved_semantics_blocked) ... ok
+test_10_two_phase_blocked_on_unresolved_seq (test_toolchain.TestGeneratorValidator.test_10_two_phase_blocked_on_unresolved_seq) ... ok
+test_11_signature_structure_only (test_toolchain.TestGeneratorValidator.test_11_signature_structure_only) ... ok
+test_12_illegal_inputs_failed (test_toolchain.TestGeneratorValidator.test_12_illegal_inputs_failed) ... ok
+test_13_boundary_no_external_writes (test_toolchain.TestGeneratorValidator.test_13_boundary_no_external_writes) ... ok
+test_01_catalog_scope (test_toolchain.TestSchemas.test_01_catalog_scope) ... ok
+test_02_all_schemas_executable (test_toolchain.TestSchemas.test_02_all_schemas_executable) ... ok
+test_03_schema_evaluator_rejects_bad_types_and_extra_fields (test_toolchain.TestSchemas.test_03_schema_evaluator_rejects_bad_types_and_extra_fields) ... ok
+test_04_unresolved_rules_catalog (test_toolchain.TestSchemas.test_04_unresolved_rules_catalog) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.148s
+
+OK

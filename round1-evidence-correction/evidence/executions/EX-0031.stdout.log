@@ -1,0 +1,1 @@
+{"case_id": "illegal-decision-authority", "status": "FAIL", "passed": 32, "checks": 33, "failed": ["D01_decision_authority_and_approved_rules"], "unresolved_spec_ids": []}

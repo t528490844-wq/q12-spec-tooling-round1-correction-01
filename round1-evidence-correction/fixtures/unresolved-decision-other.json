@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-decision-other",
+  "expected_codes": [
+    "SPEC-OD-OTHER"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "OTHER_UNDEFINED_DECISION_SEMANTICS"
+  ]
+}

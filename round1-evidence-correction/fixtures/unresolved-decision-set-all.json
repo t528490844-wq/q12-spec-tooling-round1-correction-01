@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-decision-set-all",
+  "expected_codes": [
+    "SPEC-OD-SET-VS-ALL"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "SET_VS_ALL_PRECEDENCE"
+  ]
+}

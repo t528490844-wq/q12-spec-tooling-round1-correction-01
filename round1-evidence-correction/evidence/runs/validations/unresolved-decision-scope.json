@@ -1,0 +1,276 @@
+{
+  "case_id": "unresolved-decision-scope",
+  "check_count": 32,
+  "checks": [
+    {
+      "code": "S00_approved_object_boundary",
+      "detail": {
+        "extra": [],
+        "main": [
+          "SnapshotManifest",
+          "FileArtifact",
+          "OwnerDecision"
+        ],
+        "spec_scope": "Q12-SPEC-TOOLING-ROUND1",
+        "support": [
+          "OwnerIdentity",
+          "TrustAnchorRecord",
+          "PendingFileRecord",
+          "FileVerificationRecord",
+          "FileReference"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S00_no_unresolved_symbolic_refs",
+      "detail": {
+        "unresolved_symbolic_refs": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_SnapshotManifest[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileArtifact[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileArtifact[1]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_OwnerDecision[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_OwnerIdentity[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_TrustAnchorRecord[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileReference[0]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileReference[1]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileReference[2]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "S01_FileReference[3]",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_SnapshotManifest_SNM-4beaa37e271b69372289801ecac86649",
+      "detail": {
+        "declared": "SNM-4beaa37e271b69372289801ecac86649",
+        "expected": "SNM-4beaa37e271b69372289801ecac86649"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileArtifact_ART-24a5a3da46c325b0dbd04e642a4ef300",
+      "detail": {
+        "declared": "ART-24a5a3da46c325b0dbd04e642a4ef300",
+        "expected": "ART-24a5a3da46c325b0dbd04e642a4ef300"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileArtifact_ART-6492ad81a76920dcc7b63e89ffc8332f",
+      "detail": {
+        "declared": "ART-6492ad81a76920dcc7b63e89ffc8332f",
+        "expected": "ART-6492ad81a76920dcc7b63e89ffc8332f"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_OwnerDecision_DEC-fe951648376666f131f524a22efb6f91",
+      "detail": {
+        "declared": "DEC-fe951648376666f131f524a22efb6f91",
+        "expected": "DEC-fe951648376666f131f524a22efb6f91"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_OwnerIdentity_OWN-418f5a2d0aa6dec8a60b4febcb62f160",
+      "detail": {
+        "declared": "OWN-418f5a2d0aa6dec8a60b4febcb62f160",
+        "expected": "OWN-418f5a2d0aa6dec8a60b4febcb62f160"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_TrustAnchorRecord_TRT-298122d30ef29f15fc11db1434cc7b71",
+      "detail": {
+        "declared": "TRT-298122d30ef29f15fc11db1434cc7b71",
+        "expected": "TRT-298122d30ef29f15fc11db1434cc7b71"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileReference_REF-1d076586e1c8c67985fc3fc7b2aa75f1",
+      "detail": {
+        "declared": "REF-1d076586e1c8c67985fc3fc7b2aa75f1",
+        "expected": "REF-1d076586e1c8c67985fc3fc7b2aa75f1"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileReference_REF-8e65c0e8a806c5ea8d764741f0336b59",
+      "detail": {
+        "declared": "REF-8e65c0e8a806c5ea8d764741f0336b59",
+        "expected": "REF-8e65c0e8a806c5ea8d764741f0336b59"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileReference_REF-c60ea1ffcd23fc84ffa7381e98ad4c12",
+      "detail": {
+        "declared": "REF-c60ea1ffcd23fc84ffa7381e98ad4c12",
+        "expected": "REF-c60ea1ffcd23fc84ffa7381e98ad4c12"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "I01_FileReference_REF-dd765076aa2e86fd901378edf446d6b9",
+      "detail": {
+        "declared": "REF-dd765076aa2e86fd901378edf446d6b9",
+        "expected": "REF-dd765076aa2e86fd901378edf446d6b9"
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "R01_reference_integrity",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "F01_no_identity_cycle",
+      "detail": {
+        "cycles": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "F02_no_raw_fact_writeback",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "F03_first_verification_identity_computable",
+      "detail": {
+        "artifact_count": 2
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "F04_fileartifact_no_mutable_state",
+      "detail": {
+        "hits": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "F05_two_phase_structure",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "M01_snapshot_source_and_signature_scope",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "D01_decision_authority_and_approved_rules",
+      "detail": {
+        "errors": []
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "P01_data_state_principles",
+      "detail": {
+        "independent_dimensions": [
+          "execution",
+          "self_report",
+          "mathematical",
+          "adoption",
+          "production_certification"
+        ],
+        "principle_assertions": {
+          "five_state_dimensions_independent": true,
+          "historical_proven_not_inherited": true,
+          "no_production_semantics_invented": true,
+          "obligations_216_144_not_mapped": true
+        },
+        "provenance": [
+          "RAW_FACT",
+          "DERIVED",
+          "ADJUDICATION"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "code": "U_SPEC-OD-FULL-SCOPE",
+      "detail": "trigger=FULL_SCOPE_MATCHING",
+      "status": "BLOCKED"
+    }
+  ],
+  "claim_scope": "NOT_CERTIFIED",
+  "failed": [],
+  "passed": 31,
+  "schema": "q12-spec-tooling-round1-validation-result/v1",
+  "status": "BLOCKED",
+  "unresolved_spec_ids": [
+    "SPEC-OD-FULL-SCOPE"
+  ]
+}

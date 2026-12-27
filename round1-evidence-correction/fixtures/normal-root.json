@@ -1,0 +1,16 @@
+{
+  "case_id": "normal-root",
+  "expected_codes": [
+    "S00_approved_object_boundary",
+    "R01_reference_integrity",
+    "F01_no_identity_cycle",
+    "F02_no_raw_fact_writeback",
+    "F03_first_verification_identity_computable",
+    "F04_fileartifact_no_mutable_state",
+    "F05_two_phase_structure",
+    "M01_snapshot_source_and_signature_scope",
+    "D01_decision_authority_and_approved_rules",
+    "P01_data_state_principles"
+  ],
+  "expected_status": "PASS"
+}

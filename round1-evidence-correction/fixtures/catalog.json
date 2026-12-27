@@ -1,0 +1,324 @@
+{
+  "base": "fixtures/base.json",
+  "cases": [
+    {
+      "case_id": "normal-root",
+      "expected_codes": [
+        "S00_approved_object_boundary",
+        "R01_reference_integrity",
+        "F01_no_identity_cycle",
+        "F02_no_raw_fact_writeback",
+        "F03_first_verification_identity_computable",
+        "F04_fileartifact_no_mutable_state",
+        "F05_two_phase_structure",
+        "M01_snapshot_source_and_signature_scope",
+        "D01_decision_authority_and_approved_rules",
+        "P01_data_state_principles"
+      ],
+      "expected_status": "PASS",
+      "input": "fixtures/normal-root.json"
+    },
+    {
+      "case_id": "normal-derived",
+      "expected_codes": [
+        "M01_snapshot_source_and_signature_scope"
+      ],
+      "expected_status": "PASS",
+      "input": "fixtures/normal-derived.json"
+    },
+    {
+      "case_id": "boundary-empty-lists",
+      "expected_codes": [
+        "M01_snapshot_source_and_signature_scope"
+      ],
+      "expected_status": "PASS",
+      "input": "fixtures/boundary-empty-lists.json"
+    },
+    {
+      "case_id": "boundary-minimal-objects",
+      "expected_codes": [
+        "S00_approved_object_boundary"
+      ],
+      "expected_status": "PASS",
+      "input": "fixtures/boundary-minimal-objects.json"
+    },
+    {
+      "case_id": "illegal-structure-unknown-type",
+      "expected_codes": [
+        "S00_approved_object_boundary"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-structure-unknown-type.json"
+    },
+    {
+      "case_id": "illegal-structure-mutable-state",
+      "expected_codes": [
+        "S01_FileArtifact[0]",
+        "F04_fileartifact_no_mutable_state"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-structure-mutable-state.json"
+    },
+    {
+      "case_id": "illegal-identity-break",
+      "expected_codes": [
+        "I01_"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-identity-break.json"
+    },
+    {
+      "case_id": "illegal-reference-missing",
+      "expected_codes": [
+        "R01_reference_integrity"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-reference-missing.json"
+    },
+    {
+      "case_id": "illegal-identity-cycle",
+      "expected_codes": [
+        "S00_no_unresolved_symbolic_refs"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-identity-cycle.json"
+    },
+    {
+      "case_id": "illegal-raw-fact-source",
+      "expected_codes": [
+        "F02_no_raw_fact_writeback"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-raw-fact-source.json"
+    },
+    {
+      "case_id": "illegal-raw-fact-writeback",
+      "expected_codes": [
+        "F02_no_raw_fact_writeback",
+        "SPEC-FA-SEQ"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-raw-fact-writeback.json"
+    },
+    {
+      "case_id": "illegal-trust-claim",
+      "expected_codes": [
+        "S01_TrustAnchorRecord[0]"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-trust-claim.json"
+    },
+    {
+      "case_id": "illegal-snapshot-trust-claim",
+      "expected_codes": [
+        "M01_snapshot_source_and_signature_scope"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-snapshot-trust-claim.json"
+    },
+    {
+      "case_id": "illegal-decision-authority",
+      "expected_codes": [
+        "D01_decision_authority_and_approved_rules"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-decision-authority.json"
+    },
+    {
+      "case_id": "illegal-root-source-ref",
+      "expected_codes": [
+        "M01_snapshot_source_and_signature_scope"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-root-source-ref.json"
+    },
+    {
+      "case_id": "illegal-derived-bad-status",
+      "expected_codes": [
+        "M01_snapshot_source_and_signature_scope"
+      ],
+      "expected_status": "FAIL",
+      "input": "fixtures/illegal-derived-bad-status.json"
+    },
+    {
+      "case_id": "unresolved-decision-scope",
+      "expected_codes": [
+        "SPEC-OD-FULL-SCOPE"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-scope.json"
+    },
+    {
+      "case_id": "unresolved-decision-set-all",
+      "expected_codes": [
+        "SPEC-OD-SET-VS-ALL"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-set-all.json"
+    },
+    {
+      "case_id": "unresolved-decision-rejected-override",
+      "expected_codes": [
+        "SPEC-OD-REJECTED-OVERRIDE"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-rejected-override.json"
+    },
+    {
+      "case_id": "unresolved-decision-partial-supersede",
+      "expected_codes": [
+        "SPEC-OD-PARTIAL-SUPERSEDE"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-partial-supersede.json"
+    },
+    {
+      "case_id": "unresolved-decision-time-order",
+      "expected_codes": [
+        "SPEC-OD-TIME-ORDER"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-time-order.json"
+    },
+    {
+      "case_id": "unresolved-decision-revocation",
+      "expected_codes": [
+        "SPEC-OD-REVOCATION"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-revocation.json"
+    },
+    {
+      "case_id": "unresolved-decision-other",
+      "expected_codes": [
+        "SPEC-OD-OTHER"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-decision-other.json"
+    },
+    {
+      "case_id": "unresolved-d04-adjudication",
+      "expected_codes": [
+        "SPEC-OD-D04-D21"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-d04-adjudication.json"
+    },
+    {
+      "case_id": "unresolved-readjudicate",
+      "expected_codes": [
+        "SPEC-OD-READJUDICATE"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-readjudicate.json"
+    },
+    {
+      "case_id": "unresolved-verification-two-phase",
+      "expected_codes": [
+        "F05_two_phase_structure",
+        "SPEC-FA-SEQ",
+        "SPEC-FA-STATE-DERIVATION",
+        "SPEC-FA-REVOCATION",
+        "SPEC-FA-CONCURRENCY"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-verification-two-phase.json"
+    },
+    {
+      "case_id": "unresolved-pending-file",
+      "expected_codes": [
+        "SPEC-PENDING-RESOLUTION"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-pending-file.json"
+    },
+    {
+      "case_id": "unresolved-trust-signature",
+      "expected_codes": [
+        "SPEC-SM-TRUST-SIG"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-trust-signature.json"
+    },
+    {
+      "case_id": "unresolved-trust-key-rotation",
+      "expected_codes": [
+        "SPEC-SM-TRUST-ROTATION"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-trust-key-rotation.json"
+    },
+    {
+      "case_id": "unresolved-trust-genesis",
+      "expected_codes": [
+        "SPEC-SM-TRUST-GENESIS"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-trust-genesis.json"
+    },
+    {
+      "case_id": "unresolved-trust-recovery",
+      "expected_codes": [
+        "SPEC-SM-TRUST-RECOVERY"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-trust-recovery.json"
+    },
+    {
+      "case_id": "unresolved-snapshot-source-status",
+      "expected_codes": [
+        "SPEC-SM-SOURCE-STATUS"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-snapshot-source-status.json"
+    },
+    {
+      "case_id": "unresolved-verification-state-derivation",
+      "expected_codes": [
+        "SPEC-FA-STATE-DERIVATION"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-verification-state-derivation.json"
+    },
+    {
+      "case_id": "unresolved-verification-revocation",
+      "expected_codes": [
+        "SPEC-FA-REVOCATION"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-verification-revocation.json"
+    },
+    {
+      "case_id": "unresolved-verification-concurrency",
+      "expected_codes": [
+        "SPEC-FA-CONCURRENCY"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-verification-concurrency.json"
+    },
+    {
+      "case_id": "unresolved-historical-proven",
+      "expected_codes": [
+        "SPEC-PR-HISTORICAL-PROVEN"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-historical-proven.json"
+    },
+    {
+      "case_id": "unresolved-216-144-mapping",
+      "expected_codes": [
+        "SPEC-PR-216-144"
+      ],
+      "expected_status": "BLOCKED",
+      "input": "fixtures/unresolved-216-144-mapping.json"
+    }
+  ],
+  "categories": {
+    "BLOCKED": 21,
+    "FAIL": 12,
+    "PASS": 4
+  },
+  "count": 37,
+  "schema": "q12-spec-tooling-round1-fixture-catalog/v1",
+  "task": "Q12-SPEC-TOOLING-ROUND1"
+}

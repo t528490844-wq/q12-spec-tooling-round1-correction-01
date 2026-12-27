@@ -1,0 +1,21 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-raw-fact-writeback",
+  "expected_codes": [
+    "F02_no_raw_fact_writeback",
+    "SPEC-FA-SEQ"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "FileVerificationRecord": [
+      {
+        "artifact_ref": "@FileArtifact:art_raw",
+        "key": "fv1",
+        "observed_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "phase": "PHASE_1",
+        "recorded_by_owner_ref": "@OwnerIdentity:owner_a",
+        "verification_seq": 1
+      }
+    ]
+  }
+}

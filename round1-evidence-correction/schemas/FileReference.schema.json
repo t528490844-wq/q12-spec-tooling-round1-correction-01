@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/FileReference",
+  "title": "FileReference (approved supporting object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "ref_id = REF-' + sha256(canonical(identity fields excluding ref_id))[:32]",
+  "type": "object",
+  "required": ["object_type", "ref_id", "target_kind", "target_id", "target_sha256", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "FileReference"},
+    "ref_id": {"type": "string", "pattern": "^REF-[0-9a-f]{32}$"},
+    "target_kind": {"enum": ["OwnerIdentity", "TrustAnchorRecord", "PendingFileRecord", "FileVerificationRecord", "FileReference", "SnapshotManifest", "FileArtifact", "OwnerDecision"]},
+    "target_id": {"type": "string", "pattern": "^[A-Z]{3}-[0-9a-f]{32}$"},
+    "target_sha256": {"type": ["string", "null"], "format": "sha256-hex"},
+    "provenance": {"enum": ["RAW_FACT", "DERIVED", "ADJUDICATION"]}
+  }
+}

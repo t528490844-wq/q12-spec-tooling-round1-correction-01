@@ -1,0 +1,1 @@
+{"case_id": "unresolved-verification-two-phase", "status": "BLOCKED", "passed": 35, "checks": 39, "failed": [], "unresolved_spec_ids": ["SPEC-FA-SEQ", "SPEC-FA-STATE-DERIVATION", "SPEC-FA-REVOCATION", "SPEC-FA-CONCURRENCY"]}

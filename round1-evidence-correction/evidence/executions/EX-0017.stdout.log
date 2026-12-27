@@ -1,0 +1,1 @@
+{"case_id": "illegal-identity-break", "status": "FAIL", "passed": 29, "checks": 31, "failed": ["I01_FileArtifact_ART-24a5a3da46c325b0dbd04e642a4ef301", "F03_first_verification_identity_computable"], "unresolved_spec_ids": []}

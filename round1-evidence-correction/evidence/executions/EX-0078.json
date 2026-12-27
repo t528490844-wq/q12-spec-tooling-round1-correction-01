@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "tests/verify_delivery.py",
+    "--pre-zip"
+  ],
+  "category": "VALIDATION",
+  "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -I -B tests/verify_delivery.py --pre-zip",
+  "cwd": "d:\\q12\\round1-evidence-correction",
+  "ended_utc": "2026-12-27T09:55:31Z",
+  "environment": {
+    "cwd": "D:\\q12\\round1-evidence-correction",
+    "executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "flags": "-X utf8 -I -B",
+    "platform": "win32",
+    "pycache_writes_disabled": true,
+    "python": "3.13.14",
+    "pythonutf8": "1"
+  },
+  "execution_id": "EX-0078",
+  "exit_code": 0,
+  "input": null,
+  "input_sha256": null,
+  "is_correction_reexecution": true,
+  "is_original_round1_execution": false,
+  "output": null,
+  "output_sha256": null,
+  "phase": "CORRECTION_FINALIZATION",
+  "schema": "q12-spec-tooling-round1-correction-01-execution-record/v1",
+  "started_utc": "2026-12-27T09:55:31Z",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_log": "evidence/executions/EX-0078.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "{\"passed\": 14, \"total\": 14, \"all_ok\": true, \"failed\": []}\n",
+  "stdout_bytes": 58,
+  "stdout_log": "evidence/executions/EX-0078.stdout.log",
+  "stdout_sha256": "39e34e7c5ad11068b23e21ce7f02d45812254cd4db404c85fe2088443558f342"
+}

@@ -1,0 +1,143 @@
+{
+  "authorized_root": "d:\\q12\\round1-evidence-correction",
+  "checked_count": 9,
+  "checked_paths": [
+    {
+      "attributes_hex": "0x36",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\",
+      "realpath": "D:\\",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12",
+      "realpath": "D:\\q12",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction",
+      "realpath": "D:\\q12\\round1-evidence-correction",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\evidence",
+      "realpath": "D:\\q12\\round1-evidence-correction\\evidence",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\fixtures",
+      "realpath": "D:\\q12\\round1-evidence-correction\\fixtures",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\generator",
+      "realpath": "D:\\q12\\round1-evidence-correction\\generator",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\schemas",
+      "realpath": "D:\\q12\\round1-evidence-correction\\schemas",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\tests",
+      "realpath": "D:\\q12\\round1-evidence-correction\\tests",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    },
+    {
+      "attributes_hex": "0x10",
+      "checked_utc": "2026-12-27T09:55:16Z",
+      "error": null,
+      "os_path_islink": false,
+      "path": "d:\\q12\\round1-evidence-correction\\validator",
+      "realpath": "D:\\q12\\round1-evidence-correction\\validator",
+      "realpath_equals_path": true,
+      "reparse_flag_by_attributes": false,
+      "reparse_tag_hex": "0x0",
+      "reparse_tag_name": "NONE",
+      "status": "CHECKED_PASS"
+    }
+  ],
+  "checked_utc": "2026-12-27T09:55:16Z",
+  "conclusion": "CHECKED_PASS_NO_REPARSE_NO_JUNCTION_NO_SYMLINK",
+  "deprecated_dir_probe": {
+    "attributes_hex": null,
+    "checked_utc": "2026-12-27T09:55:16Z",
+    "error": "GetFileAttributesW=INVALID_FILE_ATTRIBUTES(0)",
+    "os_path_islink": null,
+    "path": "D:\\Q12-SPEC-TOOLING-ROUND1",
+    "realpath": null,
+    "realpath_equals_path": null,
+    "reparse_flag_by_attributes": null,
+    "reparse_tag_hex": null,
+    "reparse_tag_name": null,
+    "status": "ABSENT"
+  },
+  "method": "ctypes kernel32.GetFileAttributesW(FILE_ATTRIBUTE_REPARSE_POINT=0x400) + kernel32.FindFirstFileW(dwReserved0 reparse tag) + os.path.islink + os.path.realpath",
+  "schema": "q12-spec-tooling-round1-correction-01-realpath-reparse-audit/v1",
+  "status_counts": {
+    "CHECKED_PASS": 9
+  }
+}

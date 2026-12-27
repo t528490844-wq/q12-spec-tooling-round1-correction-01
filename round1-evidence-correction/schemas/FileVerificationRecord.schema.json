@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/FileVerificationRecord",
+  "title": "FileVerificationRecord (approved supporting object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "record_id = FVR-' + sha256(canonical(identity fields excluding record_id))[:32]",
+  "x-blocked-semantics": "verification_seq allocation, state derivation, revocation propagation and concurrency conflict are UNRESOLVED_SPEC and always BLOCKED for semantic acceptance.",
+  "type": "object",
+  "required": ["object_type", "record_id", "artifact_ref", "phase", "verification_seq", "observed_sha256", "recorded_by_owner_ref"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "FileVerificationRecord"},
+    "record_id": {"type": "string", "pattern": "^FVR-[0-9a-f]{32}$"},
+    "artifact_ref": {"type": "string", "pattern": "^ART-[0-9a-f]{32}$"},
+    "phase": {"enum": ["PHASE_1", "PHASE_2"]},
+    "verification_seq": {"type": "integer", "minimum": 0},
+    "observed_sha256": {"type": "string", "format": "sha256-hex"},
+    "recorded_by_owner_ref": {"type": "string", "pattern": "^OWN-[0-9a-f]{32}$"}
+  }
+}

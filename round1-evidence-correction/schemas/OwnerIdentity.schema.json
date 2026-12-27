@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/OwnerIdentity",
+  "title": "OwnerIdentity (approved supporting object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "owner_id = OWN-' + sha256(canonical(identity fields excluding owner_id))[:32]",
+  "type": "object",
+  "required": ["object_type", "owner_id", "display_name", "authorized_for_adjudication", "identity_ref"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "OwnerIdentity"},
+    "owner_id": {"type": "string", "pattern": "^OWN-[0-9a-f]{32}$"},
+    "display_name": {"type": "string", "minLength": 1, "maxLength": 128},
+    "authorized_for_adjudication": {"type": "boolean"},
+    "identity_ref": {"type": "string", "pattern": "^EVID-[A-Z0-9_-]{1,64}$"}
+  }
+}

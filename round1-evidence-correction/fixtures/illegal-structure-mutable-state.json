@@ -1,0 +1,24 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-structure-mutable-state",
+  "expected_codes": [
+    "S01_FileArtifact[0]",
+    "F04_fileartifact_no_mutable_state"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "FileArtifact": [
+      {
+        "content_bytes": 128,
+        "content_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "key": "art_derived",
+        "logical_name": "derived/snapshot_01.json",
+        "provenance": "DERIVED",
+        "source_refs": [
+          "@FileReference:ref_raw"
+        ],
+        "verification_state": "PROVEN"
+      }
+    ]
+  }
+}

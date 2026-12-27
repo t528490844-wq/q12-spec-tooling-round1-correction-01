@@ -1,0 +1,38 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-decision-authority",
+  "expected_codes": [
+    "D01_decision_authority_and_approved_rules"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "OwnerDecision": [
+      {
+        "decided_by_owner_ref": "@OwnerIdentity:owner_unauth",
+        "decision_text": "Unauthorized decision",
+        "declared_rule_ids": [
+          "D-02"
+        ],
+        "key": "dec_01",
+        "semantic_triggers": [],
+        "target_refs": [
+          "@FileReference:ref_raw"
+        ]
+      }
+    ],
+    "OwnerIdentity": [
+      {
+        "authorized_for_adjudication": true,
+        "display_name": "Owner A",
+        "identity_ref": "EVID-OWNER-A",
+        "key": "owner_a"
+      },
+      {
+        "authorized_for_adjudication": false,
+        "display_name": "Unauthorized Actor",
+        "identity_ref": "EVID-ACTOR-X",
+        "key": "owner_unauth"
+      }
+    ]
+  }
+}

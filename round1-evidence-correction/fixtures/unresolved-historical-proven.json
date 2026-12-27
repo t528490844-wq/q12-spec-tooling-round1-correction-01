@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-historical-proven",
+  "expected_codes": [
+    "SPEC-PR-HISTORICAL-PROVEN"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "HISTORICAL_PROVEN_INHERITANCE"
+  ]
+}

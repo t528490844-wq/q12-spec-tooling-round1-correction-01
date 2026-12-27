@@ -1,0 +1,37 @@
+{
+  "schema": "q12-spec-tooling-round1-schema-catalog/v1",
+  "task": "Q12-SPEC-TOOLING-ROUND1",
+  "spec_status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "main_objects": ["SnapshotManifest", "FileArtifact", "OwnerDecision"],
+  "support_objects": ["OwnerIdentity", "TrustAnchorRecord", "PendingFileRecord", "FileVerificationRecord", "FileReference"],
+  "entity_expansion_allowed": false,
+  "schema_files": {
+    "OwnerIdentity": "OwnerIdentity.schema.json",
+    "TrustAnchorRecord": "TrustAnchorRecord.schema.json",
+    "PendingFileRecord": "PendingFileRecord.schema.json",
+    "FileVerificationRecord": "FileVerificationRecord.schema.json",
+    "FileReference": "FileReference.schema.json",
+    "SnapshotManifest": "SnapshotManifest.schema.json",
+    "FileArtifact": "FileArtifact.schema.json",
+    "OwnerDecision": "OwnerDecision.schema.json"
+  },
+  "identity_rule": "Every object carries object_type and a deterministic object_id = PREFIX + sha256(canonical_json(identity fields excluding object_id))[:32]. Canonical JSON: UTF-8, sort_keys=True, separators=(',', ':'), allow_nan=False, trailing LF.",
+  "approved_owner_decisions_preserved": ["P2-1", "TV-NEAR-01", "D-01", "D-02a", "D-02b", "D-02c", "D-02", "D-03"],
+  "pending_formal_text_decisions": ["D-04", "D-05", "D-06", "D-07", "D-08", "D-09", "D-10", "D-11", "D-12", "D-13", "D-14", "D-15", "D-16", "D-17", "D-18", "D-19", "D-20", "D-21"],
+  "data_state_principles": {
+    "RAW_FACT": "immutable",
+    "DERIVED": "regenerable",
+    "ADJUDICATION": "human_or_explicitly_authorized_subject_only",
+    "independent_state_dimensions": ["execution", "self_report", "mathematical", "adoption", "production_certification"],
+    "obligations_independence": "216 Proof Obligations and 144 Software Certificate Obligations are independent; no inferred mapping",
+    "historical_proven": "not automatically inherited as current mathematical status"
+  },
+  "manifest_sha_self_reference_rule": {
+    "rule_id": "SR-FIXED-R10.1-TOOLCHAIN",
+    "MANIFEST_scope": "body files only; excludes MANIFEST.json and SHA256SUMS.txt",
+    "SHA256SUMS_scope": "all delivery files except SHA256SUMS.txt itself (body + MANIFEST.json)",
+    "order": "compute MANIFEST.json first, then SHA256SUMS.txt; neither file contains its own hash"
+  },
+  "r10_1_status": "NOT_PASS",
+  "production_authorization": false
+}

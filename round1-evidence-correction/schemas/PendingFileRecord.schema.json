@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Q12-SPEC-TOOLING-ROUND1/PendingFileRecord",
+  "title": "PendingFileRecord (approved supporting object)",
+  "x-spec-status": "STRUCTURAL_TOOLCHAIN_DRAFT_NOT_PRODUCTION_SCHEMA",
+  "x-identity-rule": "pending_id = PND-' + sha256(canonical(identity fields excluding pending_id))[:32]",
+  "type": "object",
+  "required": ["object_type", "pending_id", "file_ref", "reason_code", "owner_ref"],
+  "additionalProperties": false,
+  "properties": {
+    "object_type": {"const": "PendingFileRecord"},
+    "pending_id": {"type": "string", "pattern": "^PND-[0-9a-f]{32}$"},
+    "file_ref": {"type": "string", "pattern": "^REF-[0-9a-f]{32}$"},
+    "reason_code": {"type": "string", "pattern": "^PENDING-[A-Z0-9_]+$"},
+    "owner_ref": {"type": "string", "pattern": "^OWN-[0-9a-f]{32}$"}
+  }
+}

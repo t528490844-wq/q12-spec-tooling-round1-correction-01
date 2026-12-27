@@ -1,0 +1,140 @@
+{
+  "all_ok": true,
+  "check_count": 14,
+  "checks": [
+    {
+      "detail": {
+        "actual_body": 499,
+        "manifest_body": 499
+      },
+      "id": "D01_manifest_body_set",
+      "ok": true
+    },
+    {
+      "detail": {
+        "container_artifacts": 5,
+        "pre_zip": false,
+        "sha_list_entry_count": 500,
+        "total_internal_files": 499
+      },
+      "id": "D02_manifest_count_fields",
+      "ok": true
+    },
+    {
+      "detail": {
+        "body_bytes": 1710587,
+        "container_bytes": 760044,
+        "manifest_bytes": 119331,
+        "sha_list_bytes": 56557,
+        "total_internal_bytes": 1886475
+      },
+      "id": "D03_manifest_byte_fields",
+      "ok": true
+    },
+    {
+      "detail": {
+        "entries": 499
+      },
+      "id": "D04_manifest_per_file_sha",
+      "ok": true
+    },
+    {
+      "detail": {
+        "entries": 500
+      },
+      "id": "D05_sha256sums_entries",
+      "ok": true
+    },
+    {
+      "detail": {
+        "rule": "SR-FIXED-R10.1-CORRECTION-01"
+      },
+      "id": "D06_no_self_hash",
+      "ok": true
+    },
+    {
+      "detail": {
+        "boundary_ok": true,
+        "final_files_missing_from_ledger": [],
+        "outside": [],
+        "seq_contiguous": true,
+        "write_targets": 549
+      },
+      "id": "D07_write_ledger_integrity",
+      "ok": true
+    },
+    {
+      "detail": {
+        "actual_excluding_excluded": 497,
+        "ledger_rows": 549,
+        "post_file_count": 497,
+        "post_write_targets_count": 549
+      },
+      "id": "D08_post_run_state_matches",
+      "ok": true
+    },
+    {
+      "detail": {
+        "ledger_rows": 549,
+        "post_file_count": 497
+      },
+      "id": "D09_boundary_report_counts",
+      "ok": true
+    },
+    {
+      "detail": {
+        "by_category": {
+          "TEST": 3,
+          "TOOL_CALL": 37,
+          "VALIDATION": 38
+        },
+        "execution_records": 78,
+        "index_count": 78
+      },
+      "id": "D10_execution_records",
+      "ok": true
+    },
+    {
+      "detail": {
+        "check_count": 14,
+        "note": "volatile counts of the verification execution are not embedded here to avoid circularity",
+        "passed": 14
+      },
+      "id": "D11_final_verification_self_consistency",
+      "ok": true
+    },
+    {
+      "detail": {
+        "checked_count": 9,
+        "conclusion": "CHECKED_PASS_NO_REPARSE_NO_JUNCTION_NO_SYMLINK"
+      },
+      "id": "D12_realpath_reparse_audit",
+      "ok": true
+    },
+    {
+      "detail": {
+        "members": 501,
+        "sidecar_ok": true,
+        "testzip": null,
+        "zip": "q12-spec-tooling-round1-correction-01.zip",
+        "zip_bytes": 584046,
+        "zip_sha256": "53a93100347deb4e41766f5c3fbefd532c9a7af2e8f0331e8e48dfc50d30526e"
+      },
+      "id": "D13_zip_container_integrity",
+      "ok": true
+    },
+    {
+      "detail": {
+        "original_bytes": 1153915,
+        "original_files": 436
+      },
+      "id": "D14_original_round1_unchanged",
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "passed": 14,
+  "schema": "q12-spec-tooling-round1-correction-01-delivery-verification/v1",
+  "self_reference_note": "Final counts/bytes/MANIFEST/SHA hashes are authoritative in MANIFEST.json; this report contains only counts of other files.",
+  "task": "Q12-SPEC-TOOLING-ROUND1-CORRECTION-01"
+}

@@ -1,0 +1,1 @@
+{"case_id": "illegal-structure-unknown-type", "status": "FAIL", "passed": 30, "checks": 31, "failed": ["S00_approved_object_boundary"], "unresolved_spec_ids": []}

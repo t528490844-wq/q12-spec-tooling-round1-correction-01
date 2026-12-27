@@ -1,0 +1,13 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-identity-break",
+  "expected_codes": [
+    "I01_"
+  ],
+  "expected_status": "FAIL",
+  "generator_options": {
+    "break_identity_for": [
+      "art_raw"
+    ]
+  }
+}

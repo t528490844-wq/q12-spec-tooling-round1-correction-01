@@ -1,0 +1,25 @@
+{
+  "base": "normal-root",
+  "case_id": "normal-derived",
+  "expected_codes": [
+    "M01_snapshot_source_and_signature_scope"
+  ],
+  "expected_status": "PASS",
+  "objects": {
+    "SnapshotManifest": [
+      {
+        "artifact_refs": [
+          "@FileReference:ref_derived"
+        ],
+        "created_by_owner_ref": "@OwnerIdentity:owner_a",
+        "key": "snm_derived",
+        "schema_version": "q12-spec-tooling-r10.1/1",
+        "signature_ref": "@TrustAnchorRecord:anchor_a",
+        "signature_status": "STRUCTURE_ONLY_NOT_AUTHENTICATED",
+        "snapshot_kind": "DERIVED",
+        "source_snapshot_ref": "@FileReference:ref_root_snapshot",
+        "source_snapshot_status": "REF_PRESENT"
+      }
+    ]
+  }
+}

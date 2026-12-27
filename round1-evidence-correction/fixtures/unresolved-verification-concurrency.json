@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-verification-concurrency",
+  "expected_codes": [
+    "SPEC-FA-CONCURRENCY"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "VERIFICATION_CONCURRENCY_CONFLICT"
+  ]
+}

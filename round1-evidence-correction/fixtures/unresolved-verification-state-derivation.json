@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-verification-state-derivation",
+  "expected_codes": [
+    "SPEC-FA-STATE-DERIVATION"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "VERIFICATION_STATE_DERIVATION"
+  ]
+}

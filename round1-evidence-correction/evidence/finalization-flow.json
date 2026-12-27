@@ -1,0 +1,103 @@
+{
+  "environment": {
+    "cwd": "D:\\q12\\round1-evidence-correction",
+    "executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "flags": "-X utf8 -I -B",
+    "platform": "win32",
+    "pycache_writes_disabled": true,
+    "python": "3.13.14",
+    "pythonutf8": "1"
+  },
+  "finished_utc": "2026-12-27T09:55:34Z",
+  "is_correction_reexecution": true,
+  "schema": "q12-spec-tooling-round1-correction-01-finalization-flow/v1",
+  "started_utc": "2026-12-27T09:55:30Z",
+  "steps": [
+    {
+      "description": "Pre-register finalization output paths and generate pass-1 reports",
+      "detail": {
+        "execution_count": 77,
+        "outputs": 20
+      },
+      "execution_id": null,
+      "kind": "IN_PROCESS",
+      "step_id": "S01",
+      "subprocess_record": null,
+      "utc": "2026-12-27T09:55:31Z"
+    },
+    {
+      "description": "Bootstrap MANIFEST.json and SHA256SUMS.txt",
+      "detail": {
+        "body_bytes": 1703814,
+        "body_files": 499,
+        "sha_list_entries": 500,
+        "total_internal_bytes": 1879695,
+        "total_internal_files": 501
+      },
+      "execution_id": null,
+      "kind": "IN_PROCESS",
+      "step_id": "S01B",
+      "subprocess_record": null,
+      "utc": "2026-12-27T09:55:31Z"
+    },
+    {
+      "description": "Run intermediate pre-ZIP delivery verification",
+      "detail": {
+        "exit_code": 0,
+        "stdout": "{\"passed\": 14, \"total\": 14, \"all_ok\": true, \"failed\": []}"
+      },
+      "execution_id": "EX-0078",
+      "kind": "SUBPROCESS",
+      "step_id": "S02",
+      "subprocess_record": "evidence/executions/EX-0078.json",
+      "utc": "2026-12-27T09:55:31Z"
+    },
+    {
+      "description": "Build ZIP container and .sha256 sidecar (round 1)",
+      "detail": {
+        "members": 501,
+        "zip": "q12-spec-tooling-round1-correction-01.zip",
+        "zip_bytes": 583150,
+        "zip_sha256": "bb2419e9b653d5b1a0007e99914cab57f7bdaa01ca129d971e513edf20e6e792"
+      },
+      "execution_id": null,
+      "kind": "IN_PROCESS",
+      "step_id": "S03",
+      "subprocess_record": null,
+      "utc": "2026-12-27T09:55:32Z"
+    },
+    {
+      "description": "Run full delivery verification including ZIP integrity",
+      "detail": {
+        "exit_code": 0,
+        "stdout": "{\"passed\": 14, \"total\": 14, \"all_ok\": true, \"failed\": []}"
+      },
+      "execution_id": "EX-0079",
+      "kind": "SUBPROCESS",
+      "step_id": "S04",
+      "subprocess_record": "evidence/executions/EX-0079.json",
+      "utc": "2026-12-27T09:55:33Z"
+    },
+    {
+      "description": "Regenerate reports, indices and post-run state from final ledger",
+      "detail": {
+        "execution_count": 79
+      },
+      "execution_id": null,
+      "kind": "IN_PROCESS",
+      "step_id": "S05",
+      "subprocess_record": null,
+      "utc": "2026-12-27T09:55:33Z"
+    },
+    {
+      "description": "Converge final MANIFEST.json, SHA256SUMS.txt and ZIP container",
+      "detail": {},
+      "execution_id": null,
+      "kind": "IN_PROCESS",
+      "step_id": "S06",
+      "subprocess_record": null,
+      "utc": "2026-12-27T09:55:34Z"
+    }
+  ],
+  "task": "Q12-SPEC-TOOLING-ROUND1-CORRECTION-01"
+}

@@ -1,0 +1,16 @@
+{
+  "base": "normal-root",
+  "case_id": "illegal-reference-missing",
+  "expected_codes": [
+    "R01_reference_integrity"
+  ],
+  "expected_status": "FAIL",
+  "generator_options": {
+    "ref_overrides": {
+      "FileReference:ref_derived": {
+        "target_id": "ART-00000000000000000000000000000000",
+        "target_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      }
+    }
+  }
+}

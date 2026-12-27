@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-trust-signature",
+  "expected_codes": [
+    "SPEC-SM-TRUST-SIG"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "TRUST_REAL_SIGNATURE_VERIFICATION"
+  ]
+}

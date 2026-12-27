@@ -1,0 +1,39 @@
+{
+  "schema": "q12-spec-tooling-round1-pre-run-audit/v1",
+  "task": "Q12-SPEC-TOOLING-ROUND1",
+  "captured_utc": "2026-12-27T06:46:55Z",
+  "authorized_root": "D:\\q12",
+  "canonical_root": "D:\\q12",
+  "deprecated_dir": "D:\\Q12-SPEC-TOOLING-ROUND1",
+  "deprecated_dir_status": "ABSENT_NOT_USED",
+  "pre_run_observation": {
+    "root_exists": true,
+    "real_directory": true,
+    "reparse_point": false,
+    "attributes": "Directory",
+    "visible_entries_before_first_write": [],
+    "child_count_before_first_write": 0,
+    "files": []
+  },
+  "first_write_targets": [
+    "generator/audit_preflight.py",
+    "evidence/pre-run-directory-state.json"
+  ],
+  "state_at_capture_including_first_writes": [
+    {
+      "path": "generator/audit_preflight.py",
+      "bytes": 3451,
+      "sha256": "bc175ab5ff2632e750707dce46d335602e2b1282ccd47985e18c3c2576a8aad7"
+    }
+  ],
+  "isolation_conclusion": "ISOLATED_AUTHORIZED_ROOT_EMPTY_AND_INDEPENDENT",
+  "environment": {
+    "python": "3.13.14",
+    "executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "platform": "win32",
+    "cwd": "D:\\q12"
+  },
+  "external_paths_read": [],
+  "external_paths_written": [],
+  "prohibited_actions_executed": []
+}

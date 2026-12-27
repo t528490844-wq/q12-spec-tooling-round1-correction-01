@@ -1,0 +1,1 @@
+{"case_id": "illegal-structure-mutable-state", "status": "FAIL", "passed": 29, "checks": 31, "failed": ["S01_FileArtifact[1]", "F04_fileartifact_no_mutable_state"], "unresolved_spec_ids": []}

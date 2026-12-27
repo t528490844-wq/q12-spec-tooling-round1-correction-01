@@ -1,0 +1,23 @@
+{
+  "base": "normal-derived",
+  "case_id": "illegal-derived-bad-status",
+  "expected_codes": [
+    "M01_snapshot_source_and_signature_scope"
+  ],
+  "expected_status": "FAIL",
+  "objects": {
+    "SnapshotManifest": [
+      {
+        "artifact_refs": [],
+        "created_by_owner_ref": "@OwnerIdentity:owner_a",
+        "key": "snm_derived",
+        "schema_version": "q12-spec-tooling-r10.1/1",
+        "signature_ref": null,
+        "signature_status": "STRUCTURE_ONLY_NOT_AUTHENTICATED",
+        "snapshot_kind": "DERIVED",
+        "source_snapshot_ref": "@FileReference:ref_root_snapshot",
+        "source_snapshot_status": "NOT_APPLICABLE_ROOT"
+      }
+    ]
+  }
+}

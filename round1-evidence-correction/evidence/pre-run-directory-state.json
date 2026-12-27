@@ -1,0 +1,479 @@
+{
+  "authorized_root": "d:\\q12\\round1-evidence-correction",
+  "bootstrap_files_before_ledger": [
+    "README.md",
+    "fixtures/base.json",
+    "fixtures/boundary-empty-lists.json",
+    "fixtures/boundary-minimal-objects.json",
+    "fixtures/catalog.json",
+    "fixtures/illegal-decision-authority.json",
+    "fixtures/illegal-derived-bad-status.json",
+    "fixtures/illegal-identity-break.json",
+    "fixtures/illegal-identity-cycle.json",
+    "fixtures/illegal-raw-fact-source.json",
+    "fixtures/illegal-raw-fact-writeback.json",
+    "fixtures/illegal-reference-missing.json",
+    "fixtures/illegal-root-source-ref.json",
+    "fixtures/illegal-snapshot-trust-claim.json",
+    "fixtures/illegal-structure-mutable-state.json",
+    "fixtures/illegal-structure-unknown-type.json",
+    "fixtures/illegal-trust-claim.json",
+    "fixtures/normal-derived.json",
+    "fixtures/normal-root.json",
+    "fixtures/unresolved-216-144-mapping.json",
+    "fixtures/unresolved-d04-adjudication.json",
+    "fixtures/unresolved-decision-other.json",
+    "fixtures/unresolved-decision-partial-supersede.json",
+    "fixtures/unresolved-decision-rejected-override.json",
+    "fixtures/unresolved-decision-revocation.json",
+    "fixtures/unresolved-decision-scope.json",
+    "fixtures/unresolved-decision-set-all.json",
+    "fixtures/unresolved-decision-time-order.json",
+    "fixtures/unresolved-historical-proven.json",
+    "fixtures/unresolved-pending-file.json",
+    "fixtures/unresolved-readjudicate.json",
+    "fixtures/unresolved-snapshot-source-status.json",
+    "fixtures/unresolved-trust-genesis.json",
+    "fixtures/unresolved-trust-key-rotation.json",
+    "fixtures/unresolved-trust-recovery.json",
+    "fixtures/unresolved-trust-signature.json",
+    "fixtures/unresolved-verification-concurrency.json",
+    "fixtures/unresolved-verification-revocation.json",
+    "fixtures/unresolved-verification-state-derivation.json",
+    "fixtures/unresolved-verification-two-phase.json",
+    "generator/audit_io.py",
+    "generator/boundary_audit.py",
+    "generator/build_fixtures.py",
+    "generator/capture_baseline.py",
+    "generator/correction_core.py",
+    "generator/finalize_delivery.py",
+    "generator/generate.py",
+    "generator/spec_core.py",
+    "schemas/FileArtifact.schema.json",
+    "schemas/FileReference.schema.json",
+    "schemas/FileVerificationRecord.schema.json",
+    "schemas/OwnerDecision.schema.json",
+    "schemas/OwnerIdentity.schema.json",
+    "schemas/PendingFileRecord.schema.json",
+    "schemas/SnapshotManifest.schema.json",
+    "schemas/TrustAnchorRecord.schema.json",
+    "schemas/schema-catalog.json",
+    "schemas/unresolved-spec-rules.json",
+    "tests/run_tests.py",
+    "tests/test_correction_evidence.py",
+    "tests/test_toolchain.py",
+    "tests/verify_delivery.py",
+    "validator/rules.py",
+    "validator/validate.py"
+  ],
+  "captured_utc": "2026-12-27T09:55:17Z",
+  "deprecated_dir_status": "ABSENT",
+  "deprecated_dir_used": false,
+  "directory_created_as_empty": true,
+  "empty_verified_before_bootstrap": true,
+  "environment": {
+    "cwd": "D:\\q12\\round1-evidence-correction",
+    "executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "flags": "-X utf8 -I -B",
+    "platform": "win32",
+    "pycache_writes_disabled": true,
+    "python": "3.13.14",
+    "pythonutf8": "1"
+  },
+  "overlap_with_production_or_frozen_or_active_workspace": "NO",
+  "realpath_reparse_check": "evidence/realpath-reparse-check.json",
+  "realpath_reparse_conclusion": "CHECKED_PASS_NO_REPARSE_NO_JUNCTION_NO_SYMLINK",
+  "schema": "q12-spec-tooling-round1-correction-01-pre-run-audit/v1",
+  "state_at_capture": [
+    {
+      "bytes": 2183,
+      "path": "README.md",
+      "sha256": "b16fffdc77dfc8f65ecbb142457aca86be7c2356cb2f1594ebddbbd2b4c4265b"
+    },
+    {
+      "bytes": 86613,
+      "path": "evidence/original-round1-baseline.json",
+      "sha256": "135cdb1d6a74465c392b29da39e085f15fedaa859146e030631d62e0e3a71314"
+    },
+    {
+      "bytes": 115508,
+      "path": "evidence/original-round1-evidence/MANIFEST.json",
+      "sha256": "d62ed56117bce737863763f6961ca5257a5eca219dd199ae33dbae29fe3777fa"
+    },
+    {
+      "bytes": 55373,
+      "path": "evidence/original-round1-evidence/SHA256SUMS.txt",
+      "sha256": "fdfd68fba3a5387d23bcc2cb4c92e9cb2efe128d21b4fc79b3d93602a31edb76"
+    },
+    {
+      "bytes": 1404,
+      "path": "evidence/original-round1-evidence/evidence__final-verification.json",
+      "sha256": "852317eae0e71832059d42a5e5cd254a3db517901325678aceb9cc27f5cf07a7"
+    },
+    {
+      "bytes": 84545,
+      "path": "evidence/original-round1-evidence/evidence__post-run-directory-state.json",
+      "sha256": "f15afc87b0a94e043426976c8e45916615955d3f92dacc0c99a25f21bc3070eb"
+    },
+    {
+      "bytes": 1249,
+      "path": "evidence/original-round1-evidence/evidence__pre-run-directory-state.json",
+      "sha256": "794687bffd3f91498d17ebef5daa445d807ec6830f39364e0da1d314556f21d7"
+    },
+    {
+      "bytes": 38294,
+      "path": "evidence/original-round1-evidence/evidence__test-results.json",
+      "sha256": "a5388a95b127a09e2f4f832ba1539b4a0b88b6bdba4f8c78b534c7774d0f068b"
+    },
+    {
+      "bytes": 53444,
+      "path": "evidence/original-round1-evidence/evidence__write-targets.csv",
+      "sha256": "888d3bc536ef6620adad09076a556cfee8140ab75d6a01abc5b9f22e2ccf1db1"
+    },
+    {
+      "bytes": 1083,
+      "path": "evidence/original-round1-evidence/reports__BOUNDARY_AUDIT_REPORT.md",
+      "sha256": "79a3b1206771418bcf5099003ab644addb9060a763f074af5546fdf39d6daa09"
+    },
+    {
+      "bytes": 1014,
+      "path": "evidence/original-round1-evidence/reports__EXECUTION_EVIDENCE_INDEX.md",
+      "sha256": "8fe67f1aa7aa45fe059d003ba34e958c292c259f685a4c10e9220c1cf9a9e920"
+    },
+    {
+      "bytes": 2594,
+      "path": "evidence/original-round1-evidence/reports__FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "c29dd8fd2ab9045784aff563b159d0bd829d9a496f64d8c9116317236197ffc4"
+    },
+    {
+      "bytes": 1026,
+      "path": "evidence/original-round1-evidence/reports__MANIFEST_SHA_SELF_REFERENCE_RULE.md",
+      "sha256": "1fea6f7087c1d1a05ac0cc46b7a4d8b89e44a1b76ab87e1cd47f99c22e48a985"
+    },
+    {
+      "bytes": 4782,
+      "path": "evidence/realpath-reparse-check.json",
+      "sha256": "64163713ec45a4e032ffce3fc56ea40aa7dbe5b8a3c83eef2650adf44881bcc6"
+    },
+    {
+      "bytes": 18574,
+      "path": "evidence/write-targets.csv",
+      "sha256": "39d07795a5707b20a9c81a61f702590232b4a5c6e9cfe17ebe93977b54448443"
+    },
+    {
+      "bytes": 3022,
+      "path": "fixtures/base.json",
+      "sha256": "a04591fe4ae75bd0e66eac585bd1880ce9f3ec71956ac210e7b2c645320d9f2b"
+    },
+    {
+      "bytes": 706,
+      "path": "fixtures/boundary-empty-lists.json",
+      "sha256": "62658ab702f1f1178545680cb3c40e7b454afb3f5d44ee610b6a9a956bc19ff4"
+    },
+    {
+      "bytes": 337,
+      "path": "fixtures/boundary-minimal-objects.json",
+      "sha256": "200042aa6fbb55aa9b98495f8374d3aaae327a75d8e1f7003007593ec475c5ba"
+    },
+    {
+      "bytes": 9095,
+      "path": "fixtures/catalog.json",
+      "sha256": "da8b1904c3dace3ffbe59156b8db829b3bd4eeaedbfd70c874b26714e985e2df"
+    },
+    {
+      "bytes": 910,
+      "path": "fixtures/illegal-decision-authority.json",
+      "sha256": "d4999951fa9f084e9fea296e9d555af6f44501c22f28cc64e1f777d09921e348"
+    },
+    {
+      "bytes": 669,
+      "path": "fixtures/illegal-derived-bad-status.json",
+      "sha256": "d0bd005b2a0a4579d3e55d5b44726dde1d9d9b603646df797e2bc23a0932a5c3"
+    },
+    {
+      "bytes": 214,
+      "path": "fixtures/illegal-identity-break.json",
+      "sha256": "107a6065f6d373f87635b335987bdbb39ce226ba97712c38b57c62b65bc0c3d6"
+    },
+    {
+      "bytes": 1926,
+      "path": "fixtures/illegal-identity-cycle.json",
+      "sha256": "250146627391e316dd96cf6031eeb77175a3e8675364ac37d9bd64af2e997598"
+    },
+    {
+      "bytes": 520,
+      "path": "fixtures/illegal-raw-fact-source.json",
+      "sha256": "87bf476d5e2c17ced7602b779d0c771bf2a500863e2a142bb0cc281ad48ca8bc"
+    },
+    {
+      "bytes": 535,
+      "path": "fixtures/illegal-raw-fact-writeback.json",
+      "sha256": "b44051de198731ff344f01120ebe0b550fe914ecdbbba86adb4ba9ee88fe2e57"
+    },
+    {
+      "bytes": 413,
+      "path": "fixtures/illegal-reference-missing.json",
+      "sha256": "d874809d94d456b4172cf2f653d340d2cfe031077b9b1546668697b728025ebe"
+    },
+    {
+      "bytes": 649,
+      "path": "fixtures/illegal-root-source-ref.json",
+      "sha256": "7971e23fbb596c15900378d72203d406d0869dff871cb54941adfa4d9ec520d8"
+    },
+    {
+      "bytes": 701,
+      "path": "fixtures/illegal-snapshot-trust-claim.json",
+      "sha256": "c069b30ba7a8db161ce5c553bee3f730bf9418359894a5cc0c755fd9557428a1"
+    },
+    {
+      "bytes": 612,
+      "path": "fixtures/illegal-structure-mutable-state.json",
+      "sha256": "bdbfd89c047559af91e4d1ea80427bbcd9900fa336a97ac6aad61f44bd655db1"
+    },
+    {
+      "bytes": 232,
+      "path": "fixtures/illegal-structure-unknown-type.json",
+      "sha256": "6f05f8e044caf604339d1d71947552eb4247a498e7181f0cba4e1f90b0253bb7"
+    },
+    {
+      "bytes": 410,
+      "path": "fixtures/illegal-trust-claim.json",
+      "sha256": "52ac68b0aa172ae2b930f9c494d988f598cc710b6ee367c3e71da14e999bdcb1"
+    },
+    {
+      "bytes": 719,
+      "path": "fixtures/normal-derived.json",
+      "sha256": "ad2afa93114f121f32b2ba122584c060815a4a8f346dde5cf6a1542af03e24d4"
+    },
+    {
+      "bytes": 466,
+      "path": "fixtures/normal-root.json",
+      "sha256": "8e3b8b2a2fc82a1e8164eda38cf4c895ef1332fec0043aeab0165ec08d7aa63d"
+    },
+    {
+      "bytes": 294,
+      "path": "fixtures/unresolved-216-144-mapping.json",
+      "sha256": "867a45257bec765c48b58317362a112b5a33241e6474c2dafd30047be1417f2c"
+    },
+    {
+      "bytes": 541,
+      "path": "fixtures/unresolved-d04-adjudication.json",
+      "sha256": "955bd5a2e9e2b649415e0a4df98fe9113a526d68e3217f5268b92cc8f3cb7d4f"
+    },
+    {
+      "bytes": 222,
+      "path": "fixtures/unresolved-decision-other.json",
+      "sha256": "af9b3f988a3703e6bc7ad95bf8bbc8d0249d31debd4303a002535d383af7b791"
+    },
+    {
+      "bytes": 229,
+      "path": "fixtures/unresolved-decision-partial-supersede.json",
+      "sha256": "707167ebd1a56c7a74c84e388d316099f7281bf488f4907a1bfd0d041c781569"
+    },
+    {
+      "bytes": 247,
+      "path": "fixtures/unresolved-decision-rejected-override.json",
+      "sha256": "b31fd889b88f453733863f269609e82759ba3ddb0e2c08e94984f1564be91255"
+    },
+    {
+      "bytes": 220,
+      "path": "fixtures/unresolved-decision-revocation.json",
+      "sha256": "79e407c54e47515e5eee0e50490c60f1ef796c04215e1c620f33a8d0bfd750cb"
+    },
+    {
+      "bytes": 212,
+      "path": "fixtures/unresolved-decision-scope.json",
+      "sha256": "c93274eed59e6f86685f4d55c3525ee68d3df3b72c67a66350a44aab1301a7c4"
+    },
+    {
+      "bytes": 216,
+      "path": "fixtures/unresolved-decision-set-all.json",
+      "sha256": "01f20f31b0fa96a54eedc851824474dacfa8ea25f8cbd053cb6cb586a7b4b4ef"
+    },
+    {
+      "bytes": 211,
+      "path": "fixtures/unresolved-decision-time-order.json",
+      "sha256": "879f9bea46f5d6751dd50a62fbe2b538efbc86541cec872ad237e9a8114aad81"
+    },
+    {
+      "bytes": 232,
+      "path": "fixtures/unresolved-historical-proven.json",
+      "sha256": "58711a96e816612f677223bb77dab220afd6b604890a5fe20bd48cc9873f172f"
+    },
+    {
+      "bytes": 398,
+      "path": "fixtures/unresolved-pending-file.json",
+      "sha256": "dc5a22d9ae772e39de84d50f62107143c9a59275d29d747da1e62d9e0b222f80"
+    },
+    {
+      "bytes": 224,
+      "path": "fixtures/unresolved-readjudicate.json",
+      "sha256": "35f1a342e718e616560ac5ad001f1c909c39762026dc2d065d0a8d6d88cd7deb"
+    },
+    {
+      "bytes": 246,
+      "path": "fixtures/unresolved-snapshot-source-status.json",
+      "sha256": "cff6a7333b91fbd8c17870a1d5413311f2f338d3097dafc83fced4a9dbd92b4e"
+    },
+    {
+      "bytes": 229,
+      "path": "fixtures/unresolved-trust-genesis.json",
+      "sha256": "fff7dc0150f6f2174bf91fe8211a6a7ef3b04c3d99e652ccd5e0fcd8cf617af6"
+    },
+    {
+      "bytes": 219,
+      "path": "fixtures/unresolved-trust-key-rotation.json",
+      "sha256": "c71f088109427ea2b3fb4bc2fbb551f5db375b4c9542833aca21c3f18d2ccdff"
+    },
+    {
+      "bytes": 219,
+      "path": "fixtures/unresolved-trust-recovery.json",
+      "sha256": "b52d32cf1a2d21791e0353efd69da832de33c1d925be897b7557934b728216e2"
+    },
+    {
+      "bytes": 226,
+      "path": "fixtures/unresolved-trust-signature.json",
+      "sha256": "c387f5f99e90093606ca01464dfa5b8a0c70f336bc20a0a053a538adb3f2088a"
+    },
+    {
+      "bytes": 237,
+      "path": "fixtures/unresolved-verification-concurrency.json",
+      "sha256": "c68b68ed0b1b5a44d084f921357687eb6822e04c062673989d27a47a5218ccc6"
+    },
+    {
+      "bytes": 237,
+      "path": "fixtures/unresolved-verification-revocation.json",
+      "sha256": "5edc8c702954e3e241980049f330c5f99054169a599c072721b6ff91edf317bf"
+    },
+    {
+      "bytes": 243,
+      "path": "fixtures/unresolved-verification-state-derivation.json",
+      "sha256": "b30bf457857e762b4f2d7c95caa77c96f0aa28e16152c8f3306af4221bcb06e4"
+    },
+    {
+      "bytes": 936,
+      "path": "fixtures/unresolved-verification-two-phase.json",
+      "sha256": "4e90e39acc605f8d65930aa6adb5bfafb7109885967927eb1d705e7cc586e2bb"
+    },
+    {
+      "bytes": 641,
+      "path": "generator/audit_io.py",
+      "sha256": "f897701aea5dd9f4d32a0c1904995215813105e51ae08f50c0b0a308f05d404f"
+    },
+    {
+      "bytes": 7821,
+      "path": "generator/boundary_audit.py",
+      "sha256": "a3cc228dbe4d79df786bb89a0b81cb64128029c1a3070d410f85b5498d077ba0"
+    },
+    {
+      "bytes": 16017,
+      "path": "generator/build_fixtures.py",
+      "sha256": "06802f1eb28ff8162b25492a37618dcaa56d3a9e912214065b50ef3080472927"
+    },
+    {
+      "bytes": 6409,
+      "path": "generator/capture_baseline.py",
+      "sha256": "4c6ab00c55335db9ff142931341c49fedec5547070412208ad0c5363eb45b69c"
+    },
+    {
+      "bytes": 9197,
+      "path": "generator/correction_core.py",
+      "sha256": "4880a32a0064bb9f37f48ef7cd87ed225186b959520cad60a7acb72165ab1f48"
+    },
+    {
+      "bytes": 42710,
+      "path": "generator/finalize_delivery.py",
+      "sha256": "5b600b091dd7ecb46e3eab90b9ecb6b6e122f6302f46527f400b04203ccda8f9"
+    },
+    {
+      "bytes": 10354,
+      "path": "generator/generate.py",
+      "sha256": "5938bd8753d84c2a1512d83d41a52de3311187dbde4094dcb877add48126d7a8"
+    },
+    {
+      "bytes": 7848,
+      "path": "generator/spec_core.py",
+      "sha256": "33ec30eacccaff52f508f84f240035f81f0ee1d72e92b91d7111a58bd1c011d1"
+    },
+    {
+      "bytes": 1345,
+      "path": "schemas/FileArtifact.schema.json",
+      "sha256": "8e0ccc34be3c367329c95da325d9b4ebc0e57f135ad9559fdca359ebed114e94"
+    },
+    {
+      "bytes": 1034,
+      "path": "schemas/FileReference.schema.json",
+      "sha256": "c2d585fe3aee40715929dbb6f4d7485955cdf67cd2df6f0fbb9f166b207a3b25"
+    },
+    {
+      "bytes": 1213,
+      "path": "schemas/FileVerificationRecord.schema.json",
+      "sha256": "334ff9ba4053d4f9531c119874688fefa7dde8101c727747c9fcc3b0cfef14b3"
+    },
+    {
+      "bytes": 1474,
+      "path": "schemas/OwnerDecision.schema.json",
+      "sha256": "61668b4da0592686582b400ed09b19a3f340acb34b35525b3ea159a55c54ebaf"
+    },
+    {
+      "bytes": 849,
+      "path": "schemas/OwnerIdentity.schema.json",
+      "sha256": "5fc6b01ede4a456193a0dfd9fc4aedab05667624d672e82fa98759b283590795"
+    },
+    {
+      "bytes": 851,
+      "path": "schemas/PendingFileRecord.schema.json",
+      "sha256": "8c005562d00e079ca3268f700fc762b2c816506355581a01bc8ff317380e7f93"
+    },
+    {
+      "bytes": 1699,
+      "path": "schemas/SnapshotManifest.schema.json",
+      "sha256": "dfc3be6b4ba0fca0dfdf47055903d6fe0b06ffb52b9cd39c7ea44494f7e5777b"
+    },
+    {
+      "bytes": 1137,
+      "path": "schemas/TrustAnchorRecord.schema.json",
+      "sha256": "11fbc1f554ecb96c85dd604dbb2e7229c530c7b1636e9154ccdf8cbca6ea560a"
+    },
+    {
+      "bytes": 2353,
+      "path": "schemas/schema-catalog.json",
+      "sha256": "438f8f7d631383c6d7e416b9b7007327f431ef18c32bcfe602b20ea348f0b022"
+    },
+    {
+      "bytes": 6470,
+      "path": "schemas/unresolved-spec-rules.json",
+      "sha256": "cd83acf9bb8be9d984fa3ce1c0f485e4f24b89b034d75f4464d95e7899e552e0"
+    },
+    {
+      "bytes": 6956,
+      "path": "tests/run_tests.py",
+      "sha256": "1a42daad62f1eea504467d451782a8cca942b650e0d9ee6530cd8b9d551ee1d3"
+    },
+    {
+      "bytes": 2819,
+      "path": "tests/test_correction_evidence.py",
+      "sha256": "214b40bf7ca31e6b144a1d5cb5383b38e2dec62306de079679934d589e26942c"
+    },
+    {
+      "bytes": 7758,
+      "path": "tests/test_toolchain.py",
+      "sha256": "d9cd5212c9a4df687dc3a3a14855eba917a6fb0880f92b16ee2fb90c27788602"
+    },
+    {
+      "bytes": 12529,
+      "path": "tests/verify_delivery.py",
+      "sha256": "a4f6d3633166cc07239aa92375a2851f84a631b66bc0e635f097c5d6ee4d4e07"
+    },
+    {
+      "bytes": 14326,
+      "path": "validator/rules.py",
+      "sha256": "0682fe978c7d2ae256f10e463f17dd950440e705e2875b6ff9575d4c628be07c"
+    },
+    {
+      "bytes": 250,
+      "path": "validator/validate.py",
+      "sha256": "6181e30141126beeffc7244af79398c34efeb915eb5ff2ce990ca44874d23c74"
+    }
+  ]
+}

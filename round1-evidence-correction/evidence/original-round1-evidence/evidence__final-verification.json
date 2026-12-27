@@ -1,0 +1,66 @@
+{
+  "all_ok": true,
+  "check_count": 7,
+  "checks": [
+    {
+      "detail": {
+        "actual_body": 433,
+        "manifest_count": 433
+      },
+      "id": "D01_manifest_body_set",
+      "ok": true
+    },
+    {
+      "detail": {
+        "sha_list_entry_count": 434,
+        "total_file_count": 435
+      },
+      "id": "D02_manifest_count_fields",
+      "ok": true
+    },
+    {
+      "detail": {
+        "body_bytes": 979952,
+        "manifest_bytes": 115297,
+        "sha_list_bytes": 55272,
+        "total_bytes": 1150521
+      },
+      "id": "D03_manifest_byte_fields",
+      "ok": true
+    },
+    {
+      "detail": {
+        "entries": 433
+      },
+      "id": "D04_manifest_per_file_sha",
+      "ok": true
+    },
+    {
+      "detail": {
+        "entries": 434
+      },
+      "id": "D05_sha256sums_entries",
+      "ok": true
+    },
+    {
+      "detail": {
+        "rule": "SR-FIXED-R10.1-TOOLCHAIN"
+      },
+      "id": "D06_no_self_hash",
+      "ok": true
+    },
+    {
+      "detail": {
+        "outside": [],
+        "write_targets": 493
+      },
+      "id": "D07_write_boundary",
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "passed": 7,
+  "schema": "q12-spec-tooling-round1-delivery-verification/v1",
+  "self_reference_note": "Final counts, bytes and MANIFEST/SHA256SUMS hashes are intentionally not duplicated here; see MANIFEST.json and SHA256SUMS.txt",
+  "task": "Q12-SPEC-TOOLING-ROUND1"
+}

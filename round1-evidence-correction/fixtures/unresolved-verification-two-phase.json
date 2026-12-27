@@ -1,0 +1,32 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-verification-two-phase",
+  "expected_codes": [
+    "F05_two_phase_structure",
+    "SPEC-FA-SEQ",
+    "SPEC-FA-STATE-DERIVATION",
+    "SPEC-FA-REVOCATION",
+    "SPEC-FA-CONCURRENCY"
+  ],
+  "expected_status": "BLOCKED",
+  "objects": {
+    "FileVerificationRecord": [
+      {
+        "artifact_ref": "@FileArtifact:art_derived",
+        "key": "fv1",
+        "observed_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "phase": "PHASE_1",
+        "recorded_by_owner_ref": "@OwnerIdentity:owner_a",
+        "verification_seq": 1
+      },
+      {
+        "artifact_ref": "@FileArtifact:art_derived",
+        "key": "fv2",
+        "observed_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "phase": "PHASE_2",
+        "recorded_by_owner_ref": "@OwnerIdentity:owner_a",
+        "verification_seq": 2
+      }
+    ]
+  }
+}

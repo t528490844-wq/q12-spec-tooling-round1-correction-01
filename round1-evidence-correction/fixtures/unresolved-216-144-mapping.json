@@ -1,0 +1,14 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-216-144-mapping",
+  "expected_codes": [
+    "SPEC-PR-216-144"
+  ],
+  "expected_status": "BLOCKED",
+  "principle_assertions": {
+    "obligations_216_144_not_mapped": false
+  },
+  "unresolved_triggers": [
+    "PROOF_216_CERT_144_MAPPING"
+  ]
+}

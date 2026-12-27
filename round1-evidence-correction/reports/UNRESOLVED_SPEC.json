@@ -1,0 +1,232 @@
+{
+  "correction_evidence_gaps": [
+    {
+      "blocking_reason": "No real kernel/junction detection was executed during original Round-1 run",
+      "id": "CORR-HIST-REPARSE",
+      "object_scope": "historical boundary evidence",
+      "required_owner_adjudication": "Accept HISTORICAL_EVIDENCE_INSUFFICIENT for original Round-1 isolation",
+      "status": "HISTORICAL_EVIDENCE_INSUFFICIENT",
+      "topic": "Original Round-1 reparse_point=false static assignment"
+    },
+    {
+      "blocking_reason": "No read-collection method or coverage record existed",
+      "id": "CORR-HIST-EXTERNAL-READ",
+      "object_scope": "historical boundary evidence",
+      "required_owner_adjudication": "Accept HISTORICAL_EVIDENCE_INSUFFICIENT for original Round-1 external-read claim",
+      "status": "HISTORICAL_EVIDENCE_INSUFFICIENT",
+      "topic": "Original Round-1 external_paths_read=[] static empty array"
+    },
+    {
+      "blocking_reason": "Formula-derived count and missing finalization execution records",
+      "id": "CORR-HIST-EXEC-COUNT",
+      "object_scope": "historical execution evidence",
+      "required_owner_adjudication": "Accept UNVERIFIABLE for original Round-1 execution count",
+      "status": "EVIDENCE_MISSING",
+      "topic": "Original claimed 79 subprocess executions vs 77 records + 3 unlogged finalization calls"
+    },
+    {
+      "blocking_reason": "ZIP file absent in authorized check scope",
+      "id": "CORR-ORIG-ZIP",
+      "object_scope": "original ZIP container",
+      "required_owner_adjudication": "Provide original ZIP or accept directory-based baseline verification",
+      "status": "DECLARED_NOT_LOCALLY_VERIFIED",
+      "topic": "Declared original ZIP SHA afce9cd1... not locally located"
+    }
+  ],
+  "generated_utc": "2026-12-27T09:55:33Z",
+  "no_development_self_adjudication": true,
+  "pending_formal_text_decisions": [
+    "D-04",
+    "D-05",
+    "D-06",
+    "D-07",
+    "D-08",
+    "D-09",
+    "D-10",
+    "D-11",
+    "D-12",
+    "D-13",
+    "D-14",
+    "D-15",
+    "D-16",
+    "D-17",
+    "D-18",
+    "D-19",
+    "D-20",
+    "D-21"
+  ],
+  "rule_count": 21,
+  "rules": [
+    {
+      "blocking_reason": "无 Owner 明确批准的完整 Scope 匹配定义",
+      "id": "SPEC-OD-FULL-SCOPE",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "给出完整 Scope 匹配规则及边界",
+      "topic": "完整 Scope 匹配",
+      "trigger": "FULL_SCOPE_MATCHING"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的优先级定义",
+      "id": "SPEC-OD-SET-VS-ALL",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "裁定集合与 ALL 的优先级与冲突规则",
+      "topic": "集合与 ALL 的优先级",
+      "trigger": "SET_VS_ALL_PRECEDENCE"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的冲突消解规则",
+      "id": "SPEC-OD-REJECTED-OVERRIDE",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "裁定多条 REJECTED 与 override 的冲突消解",
+      "topic": "多条 REJECTED 与 override 冲突",
+      "trigger": "MULTIPLE_REJECTED_OVERRIDE_CONFLICT"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的部分取代规则",
+      "id": "SPEC-OD-PARTIAL-SUPERSEDE",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "裁定部分 supersede 的合法性与作用范围",
+      "topic": "部分 supersede",
+      "trigger": "PARTIAL_SUPERSEDE"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的时间排序与时钟语义",
+      "id": "SPEC-OD-TIME-ORDER",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "裁定时间排序依据与时钟/时区规则",
+      "topic": "时间排序",
+      "trigger": "TIME_ORDERING"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的撤销传播规则",
+      "id": "SPEC-OD-REVOCATION",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "裁定撤销传播范围与下游影响",
+      "topic": "撤销传播",
+      "trigger": "REVOCATION_PROPAGATION"
+    },
+    {
+      "blocking_reason": "未取得对应正式规范原文",
+      "id": "SPEC-OD-OTHER",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "提供正式规范原文并明确可执行语义",
+      "topic": "其他缺乏明确规范依据的决策语义",
+      "trigger": "OTHER_UNDEFINED_DECISION_SEMANTICS"
+    },
+    {
+      "blocking_reason": "本轮明确排除真实签名验证",
+      "id": "SPEC-SM-TRUST-SIG",
+      "object_scope": "SnapshotManifest",
+      "required_owner_adjudication": "后续轮次单独授权真实签名验证范围",
+      "topic": "ExternalTrustRoot 真实签名验证",
+      "trigger": "TRUST_REAL_SIGNATURE_VERIFICATION"
+    },
+    {
+      "blocking_reason": "本轮明确排除密钥轮换",
+      "id": "SPEC-SM-TRUST-ROTATION",
+      "object_scope": "SnapshotManifest",
+      "required_owner_adjudication": "单独裁定密钥轮换规则",
+      "topic": "密钥轮换",
+      "trigger": "TRUST_KEY_ROTATION"
+    },
+    {
+      "blocking_reason": "本轮明确排除创世信任链认证",
+      "id": "SPEC-SM-TRUST-GENESIS",
+      "object_scope": "SnapshotManifest",
+      "required_owner_adjudication": "单独裁定创世信任链认证规则",
+      "topic": "完整创世信任链认证",
+      "trigger": "TRUST_GENESIS_CHAIN_AUTHENTICATION"
+    },
+    {
+      "blocking_reason": "本轮明确排除恢复记录",
+      "id": "SPEC-SM-TRUST-RECOVERY",
+      "object_scope": "SnapshotManifest",
+      "required_owner_adjudication": "单独裁定恢复记录规则",
+      "topic": "恢复记录",
+      "trigger": "TRUST_RECOVERY_RECORDS"
+    },
+    {
+      "blocking_reason": "本轮仅批准引用约束与状态字段规则，未批准来源审批/认证状态语义",
+      "id": "SPEC-SM-SOURCE-STATUS",
+      "object_scope": "SnapshotManifest",
+      "required_owner_adjudication": "裁定额外状态字段语义",
+      "topic": "source_snapshot_status 超出引用存在性的批准语义",
+      "trigger": "SNAPSHOT_UNDEFINED_SOURCE_STATUS_SEMANTICS"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的分配规则",
+      "id": "SPEC-FA-SEQ",
+      "object_scope": "FileVerificationRecord",
+      "required_owner_adjudication": "裁定 verification_seq 分配与唯一性规则",
+      "topic": "verification_seq 分配规则",
+      "trigger": "VERIFICATION_SEQ_ALLOCATION"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的状态派生规则",
+      "id": "SPEC-FA-STATE-DERIVATION",
+      "object_scope": "FileVerificationRecord",
+      "required_owner_adjudication": "裁定状态派生与五维度独立性的具体实现",
+      "topic": "状态派生规则",
+      "trigger": "VERIFICATION_STATE_DERIVATION"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的撤销传播规则",
+      "id": "SPEC-FA-REVOCATION",
+      "object_scope": "FileVerificationRecord",
+      "required_owner_adjudication": "裁定撤销传播规则",
+      "topic": "撤销传播",
+      "trigger": "VERIFICATION_REVOCATION_PROPAGATION"
+    },
+    {
+      "blocking_reason": "无 Owner 明确批准的并发冲突处理规则",
+      "id": "SPEC-FA-CONCURRENCY",
+      "object_scope": "FileVerificationRecord",
+      "required_owner_adjudication": "裁定并发冲突消解规则",
+      "topic": "并发冲突处理",
+      "trigger": "VERIFICATION_CONCURRENCY_CONFLICT"
+    },
+    {
+      "blocking_reason": "4.4 明确两者独立，不推定映射",
+      "id": "SPEC-PR-216-144",
+      "object_scope": "FileArtifact",
+      "required_owner_adjudication": "如需映射，须由 Owner 明确给出对应关系",
+      "topic": "216 Proof Obligations 与 144 Software Certificate Obligations 映射",
+      "trigger": "PROOF_216_CERT_144_MAPPING"
+    },
+    {
+      "blocking_reason": "4.4 明确历史 PROVEN 不自动继承",
+      "id": "SPEC-PR-HISTORICAL-PROVEN",
+      "object_scope": "FileArtifact",
+      "required_owner_adjudication": "如需继承规则，须由 Owner 明确裁定",
+      "topic": "历史 PROVEN 继承为当前数学状态",
+      "trigger": "HISTORICAL_PROVEN_INHERITANCE"
+    },
+    {
+      "blocking_reason": "未取得对应正式原文，按第五节须保持待核验",
+      "id": "SPEC-OD-D04-D21",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "提供 D-04～D-21 正式原文并逐项裁定",
+      "topic": "D-04～D-21 规则重裁或推造",
+      "trigger": "D04_TO_D21_ADJUDICATION"
+    },
+    {
+      "blocking_reason": "第五节禁止重裁或改变既有 Owner 决策",
+      "id": "SPEC-OD-READJUDICATE",
+      "object_scope": "OwnerDecision",
+      "required_owner_adjudication": "Owner 明确书面变更既有决策（本轮不得执行）",
+      "topic": "重裁既有批准决策 / P2-1 / 阶段授权",
+      "trigger": "READJUDICATE_APPROVED_DECISIONS"
+    },
+    {
+      "blocking_reason": "无明确批准的非裁定消解规则",
+      "id": "SPEC-PENDING-RESOLUTION",
+      "object_scope": "PendingFileRecord",
+      "required_owner_adjudication": "裁定 PendingFileRecord 的消解语义",
+      "topic": "未决文件记录的消解状态",
+      "trigger": "PENDING_RESOLUTION_WITHOUT_ADJUDICATION"
+    }
+  ],
+  "schema": "q12-spec-tooling-round1-correction-01-unresolved-spec/v1",
+  "task": "Q12-SPEC-TOOLING-ROUND1-CORRECTION-01",
+  "validator_behavior": "BLOCKED"
+}

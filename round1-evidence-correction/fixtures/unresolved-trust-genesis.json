@@ -1,0 +1,11 @@
+{
+  "base": "normal-root",
+  "case_id": "unresolved-trust-genesis",
+  "expected_codes": [
+    "SPEC-SM-TRUST-GENESIS"
+  ],
+  "expected_status": "BLOCKED",
+  "unresolved_triggers": [
+    "TRUST_GENESIS_CHAIN_AUTHENTICATION"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "case_id": "normal-root",
+  "expected_codes": [],
+  "expected_status": "PASS",
+  "generator_options": {},
+  "objects": {
+    "FileArtifact": [
+      {
+        "content_bytes": 64,
+        "content_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "key": "art_raw",
+        "logical_name": "raw/fact_01.bin",
+        "provenance": "RAW_FACT",
+        "source_refs": []
+      },
+      {
+        "content_bytes": 128,
+        "content_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "key": "art_derived",
+        "logical_name": "derived/snapshot_01.json",
+        "provenance": "DERIVED",
+        "source_refs": [
+          "@FileReference:ref_raw"
+        ]
+      }
+    ],
+    "FileReference": [
+      {
+        "key": "ref_raw",
+        "provenance": "RAW_FACT",
+        "target_key": "art_raw",
+        "target_kind": "FileArtifact"
+      },
+      {
+        "key": "ref_derived",
+        "provenance": "DERIVED",
+        "target_key": "art_derived",
+        "target_kind": "FileArtifact"
+      },
+      {
+        "key": "ref_anchor",
+        "provenance": "DERIVED",
+        "target_key": "anchor_a",
+        "target_kind": "TrustAnchorRecord"
+      },
+      {
+        "key": "ref_root_snapshot",
+        "provenance": "DERIVED",
+        "target_key": "snm_root",
+        "target_kind": "SnapshotManifest"
+      }
+    ],
+    "OwnerDecision": [
+      {
+        "decided_by_owner_ref": "@OwnerIdentity:owner_a",
+        "decision_text": "Preserve D-02 grid parameters as approved baseline",
+        "declared_rule_ids": [
+          "D-02",
+          "D-03"
+        ],
+        "key": "dec_01",
+        "semantic_triggers": [],
+        "target_refs": [
+          "@FileReference:ref_raw"
+        ]
+      }
+    ],
+    "OwnerIdentity": [
+      {
+        "authorized_for_adjudication": true,
+        "display_name": "Owner A",
+        "identity_ref": "EVID-OWNER-A",
+        "key": "owner_a"
+      }
+    ],
+    "SnapshotManifest": [
+      {
+        "artifact_refs": [
+          "@FileReference:ref_raw",
+          "@FileReference:ref_derived"
+        ],
+        "created_by_owner_ref": "@OwnerIdentity:owner_a",
+        "key": "snm_root",
+        "schema_version": "q12-spec-tooling-r10.1/1",
+        "signature_ref": "@TrustAnchorRecord:anchor_a",
+        "signature_status": "STRUCTURE_ONLY_NOT_AUTHENTICATED",
+        "snapshot_kind": "ROOT",
+        "source_snapshot_ref": null,
+        "source_snapshot_status": "NOT_APPLICABLE_ROOT"
+      }
+    ],
+    "TrustAnchorRecord": [
+      {
+        "anchor_ref": "EVID-ANCHOR-A",
+        "key": "anchor_a",
+        "signature_present": true,
+        "signature_status": "STRUCTURE_ONLY_NOT_AUTHENTICATED",
+        "signing_key_ref": "KEY-A"
+      }
+    ]
+  },
+  "principle_assertions": {
+    "five_state_dimensions_independent": true,
+    "historical_proven_not_inherited": true,
+    "no_production_semantics_invented": true,
+    "obligations_216_144_not_mapped": true
+  },
+  "unresolved_triggers": []
+}

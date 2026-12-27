@@ -1,0 +1,1 @@
+{"case_id": "illegal-reference-missing", "status": "FAIL", "passed": 30, "checks": 31, "failed": ["R01_reference_integrity"], "unresolved_spec_ids": []}
